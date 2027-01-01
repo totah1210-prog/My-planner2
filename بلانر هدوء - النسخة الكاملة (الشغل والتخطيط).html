@@ -1,0 +1,3194 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>بلانر هدوء | التخطيط اليومي والشغل 2027</title>
+
+  <!-- Arabic Google Fonts: IBM Plex Sans Arabic, Reem Kufi, Amiri -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Reem+Kufi:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    /* =====================================================================
+       DESIGN TOKENS & THEME SYSTEM
+       ===================================================================== */
+    :root {
+      /* Outer Starry Twilight Frame */
+      --backdrop-top: #263349;
+      --backdrop-bottom: #33435e;
+
+      /* Cream Workspace Palette (Morning / Light Default) */
+      --canvas: #f9f7f2;
+      --surface: #ffffff;
+      --surface-soft: #f4f1ea;
+      --surface-gold: #f7f1e0;
+      --border: #e5dfd3;
+      --border-gold: #d2b25c;
+      --border-gold-strong: #c9a24b;
+
+      /* Text */
+      --text: #1f2b3d;
+      --text-muted: #687385;
+      --text-soft: #8d97a6;
+
+      /* Primary Navy Accent */
+      --navy: #2e3f66;
+      --navy-dark: #263349;
+      --navy-hover: #233252;
+      --navy-soft: rgba(46, 63, 102, 0.10);
+
+      /* Sidebar Binder */
+      --sidebar-top: #32425e;
+      --sidebar-bottom: #263349;
+      --tab-inactive: #dcd9d1;
+      --tab-inactive-hover: #ebe8e1;
+      --tab-inactive-text: #263349;
+      --tab-active: #f9f7f2;
+      --tab-gold: #f2ebd4;
+
+      /* Semantic */
+      --danger: #c0564a;
+      --danger-soft: rgba(192, 86, 74, 0.12);
+      --gold: #c9a24b;
+      --gold-soft: rgba(201, 162, 75, 0.16);
+      --success: #3c7a57;
+      --success-soft: rgba(60, 122, 87, 0.13);
+
+      /* Time Block Pastel Colors */
+      --blk-work-bg: #dceaf8;    --blk-work-bd: #9ec2e6;    --blk-work-tx: #244a75;
+      --blk-appt-bg: #fae0d8;    --blk-appt-bd: #ebb2a2;    --blk-appt-tx: #7d3929;
+      --blk-study-bg: #e8e0f5;   --blk-study-bd: #c5b2e6;   --blk-study-tx: #4a3573;
+      --blk-personal-bg: #dff0e4;--blk-personal-bd: #a6d4b3;--blk-personal-tx: #295738;
+      --blk-family-bg: #f5dce5;  --blk-family-bd: #dfb0c1;  --blk-family-tx: #703048;
+      --blk-rest-bg: #f9ecc9;    --blk-rest-bd: #e5cb83;    --blk-rest-tx: #6e5214;
+
+      /* Typography */
+      --font-ui: "IBM Plex Sans Arabic", system-ui, -apple-system, sans-serif;
+      --font-display: "Reem Kufi", "IBM Plex Sans Arabic", sans-serif;
+      --font-verse: "Amiri", "IBM Plex Sans Arabic", Georgia, serif;
+
+      --radius-frame: 22px;
+      --radius-card: 16px;
+      --radius-sm: 10px;
+      --shadow-card: 0 3px 14px rgba(31, 43, 61, 0.05);
+      --shadow-frame: 0 24px 60px rgba(10, 16, 28, 0.45);
+    }
+
+    /* Dark / Evening Theme */
+    body.theme-dark {
+      --backdrop-top: #10151f;
+      --backdrop-bottom: #182030;
+      --canvas: #171d29;
+      --surface: #202838;
+      --surface-soft: #1b2230;
+      --surface-gold: #2a261d;
+      --border: #303a4f;
+      --border-gold: #8c743a;
+      --border-gold-strong: #b09148;
+      --text: #eef1f6;
+      --text-muted: #9aa5b8;
+      --text-soft: #758196;
+      --navy: #5b78ad;
+      --navy-dark: #e4e9f2;
+      --navy-hover: #6c88bc;
+      --navy-soft: rgba(91, 120, 173, 0.22);
+      --sidebar-top: #1d2638;
+      --sidebar-bottom: #141b29;
+      --tab-inactive: #2d374b;
+      --tab-inactive-hover: #38445c;
+      --tab-inactive-text: #dce2ec;
+      --tab-active: #171d29;
+      --tab-gold: #363022;
+      --blk-work-bg: #22354f;    --blk-work-bd: #4971a1;    --blk-work-tx: #cfe2fa;
+      --blk-appt-bg: #452923;    --blk-appt-bd: #8a5144;    --blk-appt-tx: #f7d5cb;
+      --blk-study-bg: #322847;   --blk-study-bd: #6b5696;   --blk-study-tx: #e4d9f7;
+      --blk-personal-bg: #203829;--blk-personal-bd: #467a59;--blk-personal-tx: #d2edd9;
+      --blk-family-bg: #402531;  --blk-family-bd: #824962;  --blk-family-tx: #f3d2de;
+      --blk-rest-bg: #3d331d;    --blk-rest-bd: #856d38;    --blk-rest-tx: #f7e6bd;
+    }
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100%;
+      font-family: var(--font-ui);
+      color: var(--text);
+      overflow-x: hidden;
+    }
+
+    /* Starry Twilight Backdrop */
+    body {
+      background-color: var(--backdrop-top);
+      background-image:
+        radial-gradient(1.5px 1.5px at 12% 18%, rgba(255,255,255,0.45), transparent),
+        radial-gradient(1px 1px at 26% 62%, rgba(255,255,255,0.35), transparent),
+        radial-gradient(1.5px 1.5px at 42% 12%, rgba(255,255,255,0.4), transparent),
+        radial-gradient(1px 1px at 58% 78%, rgba(255,255,255,0.3), transparent),
+        radial-gradient(1.5px 1.5px at 74% 24%, rgba(255,255,255,0.4), transparent),
+        radial-gradient(1px 1px at 88% 54%, rgba(255,255,255,0.35), transparent),
+        radial-gradient(1px 1px at 94% 14%, rgba(255,255,255,0.35), transparent),
+        radial-gradient(1.5px 1.5px at 8% 82%, rgba(255,255,255,0.3), transparent),
+        radial-gradient(1px 1px at 34% 88%, rgba(255,255,255,0.25), transparent),
+        linear-gradient(180deg, var(--backdrop-top) 0%, var(--backdrop-bottom) 100%);
+      background-attachment: fixed;
+      padding: 16px;
+    }
+
+    .tabular { font-variant-numeric: tabular-nums; }
+    .font-display { font-family: var(--font-display); }
+    .font-verse { font-family: var(--font-verse); }
+
+    /* =====================================================================
+       MAIN BINDER FRAME (Sidebar VISUALLY ON LEFT, Workspace RTL ON RIGHT)
+       ===================================================================== */
+    .planner-frame {
+      direction: ltr; /* Places sidebar strictly on the LEFT edge */
+      max-width: 1420px;
+      min-height: calc(100vh - 32px);
+      margin: 0 auto;
+      display: flex;
+      border-radius: var(--radius-frame);
+      overflow: hidden;
+      box-shadow: var(--shadow-frame);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      background: linear-gradient(180deg, var(--sidebar-top) 0%, var(--sidebar-bottom) 100%);
+    }
+
+    /* Left Binder Sidebar */
+    .sidebar {
+      width: 178px;
+      min-width: 178px;
+      padding: 14px 0 14px 10px;
+      display: flex;
+      flex-direction: column;
+      direction: rtl;
+      user-select: none;
+      z-index: 20;
+      position: relative;
+    }
+
+    .sidebar-year-box {
+      padding: 4px 12px 12px 12px;
+      color: #ffffff;
+      text-align: right;
+    }
+    .sidebar-year-greg {
+      font-size: 23px;
+      font-weight: 700;
+      line-height: 1.1;
+      letter-spacing: 0.4px;
+    }
+    .sidebar-year-hijri {
+      font-size: 12px;
+      opacity: 0.78;
+      margin-top: 2px;
+    }
+
+    .sidebar-scroll {
+      flex: 1;
+      overflow-y: auto;
+      padding-left: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      scrollbar-width: none;
+    }
+    .sidebar-scroll::-webkit-scrollbar { display: none; }
+
+    .nav-gap { height: 7px; flex-shrink: 0; }
+
+    /* Binder Tab Pills — attached flat to the RIGHT edge of the sidebar */
+    .binder-tab {
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 8px;
+      width: calc(100% + 1px);
+      padding: 6.5px 12px 6.5px 10px;
+      margin-left: 0;
+      border: none;
+      background-color: var(--tab-inactive);
+      color: var(--tab-inactive-text);
+      font-family: var(--font-ui);
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      border-radius: 16px 0 0 16px;
+      transition: background-color 0.18s ease, transform 0.15s ease, color 0.18s ease;
+      text-align: right;
+      position: relative;
+    }
+    .binder-tab.tint-gold { background-color: var(--tab-gold); }
+    .binder-tab:hover { background-color: var(--tab-inactive-hover); }
+    .binder-tab.active {
+      background-color: var(--tab-active);
+      color: var(--navy-dark);
+      font-weight: 700;
+      z-index: 5;
+      box-shadow: -3px 2px 8px rgba(0, 0, 0, 0.08);
+    }
+    body.theme-dark .binder-tab.active { color: #eef1f6; }
+
+    .binder-tab svg {
+      width: 14px;
+      height: 14px;
+      flex-shrink: 0;
+      opacity: 0.85;
+    }
+
+    .sidebar-bottom {
+      padding: 12px 10px 2px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      direction: rtl;
+    }
+
+    .btn-quick-add {
+      width: 100%;
+      padding: 8px 10px;
+      border-radius: 12px;
+      border: none;
+      background: #f4f1ea;
+      color: #263349;
+      font-family: var(--font-ui);
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: filter 0.18s ease, transform 0.12s ease;
+    }
+    .btn-quick-add:hover { filter: brightness(0.95); }
+    .btn-quick-add:active { transform: scale(0.98); }
+
+    .sidebar-icon-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+    }
+    .sb-icon-btn {
+      height: 30px;
+      border-radius: 9px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: rgba(255, 255, 255, 0.08);
+      color: #f0f2f5;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: background 0.18s ease;
+    }
+    .sb-icon-btn:hover { background: rgba(255, 255, 255, 0.18); }
+    .sb-icon-btn svg { width: 14px; height: 14px; }
+
+    /* Main Cream Workspace */
+    .workspace {
+      flex: 1;
+      min-width: 0;
+      direction: rtl;
+      background-color: var(--canvas);
+      border-radius: 18px 0 0 18px;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      position: relative;
+    }
+
+    /* Mobile Header */
+    .mobile-bar {
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 16px 0 16px;
+    }
+    .hamburger-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    /* Top Utility Bar */
+    .top-utility {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 24px 12px 24px;
+      border-bottom: 1px solid var(--border);
+      background: var(--canvas);
+      flex-wrap: wrap;
+    }
+    .capture-wrap {
+      flex: 1;
+      min-width: 200px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 6px 14px;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+    .capture-wrap:focus-within {
+      border-color: var(--navy);
+      box-shadow: 0 0 0 3px var(--navy-soft);
+    }
+    .capture-input {
+      flex: 1;
+      border: none;
+      background: transparent;
+      color: var(--text);
+      font-family: var(--font-ui);
+      font-size: 13px;
+      outline: none;
+    }
+    .capture-input::placeholder { color: var(--text-soft); }
+    .pill-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-family: var(--font-ui);
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+      transition: background 0.16s, border-color 0.16s;
+    }
+    .pill-btn:hover { background: var(--surface-soft); border-color: var(--navy); }
+    .pill-btn-navy {
+      background: var(--navy);
+      color: #fff;
+      border-color: var(--navy);
+    }
+    .pill-btn-navy:hover { background: var(--navy-hover); color: #fff; }
+
+    /* Page Scroll Area */
+    .page-area {
+      flex: 1;
+      overflow-y: auto;
+      padding: 20px 26px 34px 26px;
+      scrollbar-width: thin;
+      scrollbar-color: var(--border) transparent;
+    }
+
+    /* =====================================================================
+       REUSABLE CARDS, BUTTONS & INPUTS
+       ===================================================================== */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-card);
+      box-shadow: var(--shadow-card);
+      padding: 18px;
+    }
+    .card-soft {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-card);
+      padding: 16px;
+    }
+    .card-gold {
+      background: var(--surface-gold);
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-card);
+      padding: 16px;
+    }
+    .btn {
+      font-family: var(--font-ui);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 15px;
+      border-radius: 10px;
+      cursor: pointer;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: all 0.16s ease;
+    }
+    .btn:hover { background: var(--surface-soft); }
+    .btn-primary {
+      background: var(--navy);
+      color: #ffffff;
+      border-color: var(--navy);
+    }
+    .btn-primary:hover { background: var(--navy-hover); color: #fff; }
+    .btn-gold {
+      background: var(--gold);
+      color: #1f2b3d;
+      border-color: var(--gold);
+    }
+    .btn-sm { padding: 5px 10px; font-size: 12px; border-radius: 8px; }
+    .btn-danger { background: var(--danger-soft); color: var(--danger); border-color: transparent; }
+
+    .input {
+      width: 100%;
+      padding: 8px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-family: var(--font-ui);
+      font-size: 13px;
+      outline: none;
+      transition: border-color 0.16s, box-shadow 0.16s;
+    }
+    .input:focus { border-color: var(--navy); box-shadow: 0 0 0 3px var(--navy-soft); }
+
+    .page-header {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+    .page-title {
+      font-family: var(--font-display);
+      font-size: 32px;
+      font-weight: 700;
+      margin: 0;
+      line-height: 1.15;
+      color: var(--navy-dark);
+    }
+    body.theme-dark .page-title { color: #eef1f6; }
+    .page-subtitle-en {
+      font-size: 13px;
+      color: var(--text-soft);
+      font-weight: 500;
+      margin-right: 8px;
+    }
+    .page-date-sub {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin: 4px 0 0 0;
+    }
+
+    /* Checkboxes (Circular & Rounded Square) */
+    .chk-round {
+      width: 20px;
+      height: 20px;
+      min-width: 20px;
+      border-radius: 50%;
+      border: 1.8px solid var(--border-gold);
+      background: var(--surface);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      color: #fff;
+      transition: all 0.16s;
+      padding: 0;
+    }
+    .chk-round.checked { background: var(--navy); border-color: var(--navy); }
+    .chk-sq {
+      width: 20px;
+      height: 20px;
+      min-width: 20px;
+      border-radius: 6px;
+      border: 1.8px solid var(--border);
+      background: var(--surface);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      color: #fff;
+      transition: all 0.16s;
+      padding: 0;
+    }
+    .chk-sq.checked { background: var(--navy); border-color: var(--navy); }
+
+    .progress-track {
+      height: 6px;
+      background: var(--surface-soft);
+      border-radius: 999px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+    .progress-fill {
+      height: 100%;
+      background: var(--navy);
+      border-radius: 999px;
+      transition: width 0.25s ease;
+    }
+
+    /* Dual Calendar Card (Iconic Widget) */
+    .dual-cal {
+      width: 245px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 8px 22px rgba(31, 43, 61, 0.08);
+      flex-shrink: 0;
+    }
+    .dual-cal-head {
+      background: var(--navy);
+      color: #ffffff;
+      padding: 7px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-weight: 700;
+      font-size: 13.5px;
+    }
+    .binder-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.65);
+    }
+    .dual-cal-body {
+      display: grid;
+      grid-template-columns: 1fr 1px 1fr;
+      align-items: center;
+      padding: 14px 8px;
+      text-align: center;
+    }
+    .dual-cal-div { height: 70px; background: var(--border); }
+    .dual-cal-day {
+      font-size: 38px;
+      font-weight: 700;
+      line-height: 1;
+      color: var(--navy-dark);
+    }
+    body.theme-dark .dual-cal-day { color: #eef1f6; }
+    .dual-cal-month { font-size: 12.5px; font-weight: 600; color: var(--text); margin-top: 4px; }
+    .dual-cal-year { font-size: 11px; color: var(--text-muted); margin-top: 1px; }
+    .dual-cal-moon {
+      border-top: 1px solid var(--border);
+      padding: 7px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      font-size: 11.5px;
+      color: var(--text-muted);
+      background: var(--surface-soft);
+    }
+
+    /* =====================================================================
+       HOME PAGE SPECIFIC
+       ===================================================================== */
+    .home-hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+    .home-greet {
+      font-family: var(--font-display);
+      font-size: 46px;
+      line-height: 1.1;
+      margin: 0;
+      color: var(--navy-dark);
+    }
+    body.theme-dark .home-greet { color: #eef1f6; }
+    .home-verse {
+      font-family: var(--font-verse);
+      font-size: 20px;
+      color: var(--text);
+      margin: 8px 0 2px 0;
+      cursor: pointer;
+    }
+    .home-verse-ref { font-size: 12px; color: var(--text-muted); }
+
+    .banner-wrap {
+      position: relative;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      margin-bottom: 16px;
+      height: 190px;
+      background: #2e3f66;
+    }
+    .banner-wrap svg, .banner-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .banner-btn {
+      position: absolute;
+      bottom: 12px;
+      left: 12px;
+      background: rgba(255, 255, 255, 0.92);
+      color: #1f2b3d;
+      border: none;
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-family: var(--font-ui);
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+    }
+
+    /* =====================================================================
+       DAILY PLAN & TIMELINE
+       ===================================================================== */
+    .daily-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 18px;
+      align-items: start;
+    }
+    .timeline-box {
+      position: relative;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-card);
+      overflow: hidden;
+      margin-top: 12px;
+    }
+    .tl-row {
+      display: grid;
+      grid-template-columns: 54px 1fr;
+      height: 54px;
+      border-bottom: 1px solid var(--border);
+      position: relative;
+    }
+    .tl-row:last-child { border-bottom: none; }
+    .tl-hour-lbl {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      padding: 6px 8px 0 0;
+      text-align: center;
+      border-left: 1px solid var(--border);
+      background: var(--surface-soft);
+    }
+    .tl-slot { position: relative; height: 100%; }
+    .tl-slot.drag-over { background: var(--navy-soft); }
+    .tl-blocks-layer {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      right: 54px;
+      left: 0;
+      pointer-events: none;
+    }
+    .tl-block {
+      position: absolute;
+      right: 6px;
+      left: 6px;
+      border-radius: 10px;
+      border: 1px solid;
+      padding: 4px 10px;
+      font-size: 12px;
+      overflow: hidden;
+      cursor: grab;
+      pointer-events: auto;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 6px;
+      transition: box-shadow 0.15s;
+    }
+    .tl-block:hover { box-shadow: 0 4px 12px rgba(0,0,0,0.12); z-index: 4; }
+    .tl-now-line {
+      position: absolute;
+      right: 0;
+      left: 0;
+      height: 2px;
+      background: #c0564a;
+      z-index: 6;
+      pointer-events: none;
+    }
+    .tl-now-pill {
+      position: absolute;
+      left: 6px;
+      top: -10px;
+      background: #c0564a;
+      color: #fff;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 999px;
+    }
+
+    /* =====================================================================
+       WEEKLY SPREAD
+       ===================================================================== */
+    .week-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+    }
+    .day-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      min-height: 210px;
+    }
+    .day-card.is-today { border: 2px solid var(--navy); }
+    .day-card.is-focus { background: var(--surface-gold); border: 1px solid var(--border-gold); }
+
+    /* =====================================================================
+       YEAR AT A GLANCE
+       ===================================================================== */
+    .year-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+    .mini-month {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px;
+    }
+    .mini-month-grid {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 2px;
+      text-align: center;
+    }
+    .mm-cell {
+      padding: 3px 1px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.14s;
+      line-height: 1.1;
+    }
+    .mm-cell:hover { background: var(--navy-soft); }
+    .mm-cell.is-today { background: var(--navy); color: #fff !important; }
+    .mm-cell.is-ramadan { background: rgba(247, 241, 224, 0.9); }
+    body.theme-dark .mm-cell.is-ramadan { background: rgba(201, 162, 75, 0.16); }
+    .mm-cell.is-eid { background: #c9a24b; color: #fff !important; }
+    .mm-greg { font-size: 11px; font-weight: 700; display: block; }
+    .mm-hijri { font-size: 8.5px; opacity: 0.72; display: block; }
+
+    /* =====================================================================
+       WORK & POMODORO STUDIO
+       ===================================================================== */
+    .work-top-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+    .timer-ring-wrap {
+      position: relative;
+      width: 240px;
+      height: 240px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    @keyframes gentleBob {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+    .cat-running { animation: gentleBob 2.2s ease-in-out infinite; }
+
+    /* =====================================================================
+       MODALS & TOAST
+       ===================================================================== */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(18, 25, 38, 0.58);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 100;
+      direction: rtl;
+    }
+    .modal-overlay.open { display: flex; }
+    .modal-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      width: 100%;
+      max-width: 520px;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 20px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #1f2b3d;
+      color: #fff;
+      padding: 9px 18px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.28);
+      z-index: 200;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.22s ease;
+    }
+    .toast.show { opacity: 1; }
+
+    /* Responsive Mobile Drawer */
+    .drawer-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(10, 15, 25, 0.55);
+      z-index: 40;
+    }
+    .drawer-backdrop.open { display: block; }
+
+    @media (max-width: 1080px) {
+      .daily-grid, .work-top-grid { grid-template-columns: 1fr; }
+      .week-grid { grid-template-columns: repeat(2, 1fr); }
+      .year-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 860px) {
+      body { padding: 0; }
+      .planner-frame {
+        border-radius: 0;
+        min-height: 100vh;
+        border: none;
+      }
+      .workspace { border-radius: 0; }
+      .mobile-bar { display: flex; }
+      .sidebar {
+        position: fixed;
+        top: 0;
+        bottom: 0;
+        left: -210px;
+        transition: left 0.25s ease;
+        background: linear-gradient(180deg, var(--sidebar-top) 0%, var(--sidebar-bottom) 100%);
+        box-shadow: 4px 0 24px rgba(0,0,0,0.3);
+        z-index: 50;
+      }
+      .sidebar.open { left: 0; }
+      .page-area { padding: 14px 14px 28px 14px; }
+      .top-utility { padding: 10px 14px; }
+      .week-grid, .year-grid { grid-template-columns: 1fr; }
+      .home-greet { font-size: 36px; }
+    }
+
+    @media print {
+      body { background: #fff !important; padding: 0 !important; }
+      .sidebar, .top-utility, .mobile-bar, .no-print, .banner-btn { display: none !important; }
+      .planner-frame { box-shadow: none !important; border: none !important; display: block !important; }
+      .workspace { border-radius: 0 !important; }
+      .card, .card-soft, .card-gold { box-shadow: none !important; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Outer Starry Frame -->
+  <div class="planner-frame">
+
+    <!-- LEFT BINDER-TAB SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-year-box">
+        <div class="sidebar-year-greg tabular" id="sbYearGreg">2027</div>
+        <div class="sidebar-year-hijri tabular" id="sbYearHijri">1448 هـ</div>
+      </div>
+
+      <div class="sidebar-scroll" id="sidebarTabs"></div>
+
+      <div class="sidebar-bottom">
+        <button class="btn-quick-add" id="btnQuickAdd">+ إضافة سريعة</button>
+        <div class="sidebar-icon-row">
+          <button class="sb-icon-btn" id="btnLightMode" title="الوضع الصباحي"></button>
+          <button class="sb-icon-btn" id="btnDarkMode" title="الوضع المسائي"></button>
+          <button class="sb-icon-btn" id="btnPrint" title="طباعة"></button>
+          <button class="sb-icon-btn" id="btnSettings" title="الإعدادات"></button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Mobile Backdrop -->
+    <div class="drawer-backdrop" id="drawerBackdrop"></div>
+
+    <!-- MAIN CREAM WORKSPACE -->
+    <div class="workspace">
+      <!-- Mobile Bar -->
+      <div class="mobile-bar no-print">
+        <button class="hamburger-btn" id="btnHamburger" title="القائمة">☰</button>
+        <span class="font-display" style="font-size:18px;font-weight:700;" id="mobileTitle">بلانر هدوء</span>
+        <button class="btn btn-sm" id="btnMobileQuick">+</button>
+      </div>
+
+      <!-- Top Utility Bar -->
+      <div class="top-utility no-print">
+        <div class="capture-wrap">
+          <span style="color:var(--gold);display:inline-flex;" id="captureBulbIcon"></span>
+          <input type="text" class="capture-input" id="quickIdeaInput" placeholder="فكرة عابرة؟ تُكتب هنا وتُفرز لاحقًا" />
+        </div>
+        <button class="pill-btn" id="btnUnsortedCount">0 للفرز</button>
+        <button class="pill-btn pill-btn-navy" id="btnSaveNow">حفظ</button>
+      </div>
+
+      <!-- Active Page View -->
+      <main class="page-area" id="pageRoot"></main>
+    </div>
+  </div>
+
+  <!-- Modal Root -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal-box" id="modalBox"></div>
+  </div>
+
+  <!-- Hidden JSON Import Input & Banner Upload -->
+  <input type="file" id="importJsonInput" accept=".json,application/json" style="display:none;" />
+  <input type="file" id="bannerUploadInput" accept="image/*" style="display:none;" />
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast"></div>
+
+  <script>
+    /* =====================================================================
+       CONSTANTS & ICONS
+       ===================================================================== */
+    const STORAGE_KEY = 'hadou_binder_planner_v1';
+
+    const NAV_GROUPS = [
+      [
+        { id: 'home',     label: 'الرئيسية', icon: 'home',    gold: false },
+        { id: 'index',    label: 'الفهرس',   icon: 'list',    gold: false },
+      ],
+      [
+        { id: 'daily',    label: 'خطة اليوم', icon: 'sun',    gold: true },
+        { id: 'weekly',   label: 'الأسبوع',   icon: 'week',   gold: true },
+        { id: 'monthly',  label: 'الشهر',     icon: 'cal',    gold: true },
+        { id: 'yearly',   label: 'السنة',     icon: 'grid',   gold: true },
+      ],
+      [
+        { id: 'work',     label: 'الشغل',     icon: 'brief',  gold: false },
+        { id: 'habits',   label: 'العادات',   icon: 'check',  gold: false },
+        { id: 'routines', label: 'الروتين',   icon: 'repeat', gold: false },
+        { id: 'projects', label: 'المشاريع',  icon: 'layers', gold: false },
+        { id: 'ideas',    label: 'الأفكار',   icon: 'pen',    gold: false },
+      ],
+      [
+        { id: 'youryear', label: 'سنتك',      icon: 'star',   gold: true },
+        { id: 'goals',    label: 'الأهداف',   icon: 'target', gold: true },
+      ],
+      [
+        { id: 'finance',  label: 'المال',     icon: 'wallet', gold: false },
+        { id: 'travel',   label: 'السفر',     icon: 'plane',  gold: false },
+        { id: 'house',    label: 'المنزل',    icon: 'house',  gold: false },
+        { id: 'sleep',    label: 'النوم',     icon: 'moon',   gold: false },
+        { id: 'health',   label: 'الصحة',     icon: 'heart',  gold: false },
+      ],
+    ];
+    const ALL_TABS = NAV_GROUPS.flat();
+
+    function svgIcon(name) {
+      const a = 'viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"';
+      const map = {
+        home: `<svg ${a}><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>`,
+        list: `<svg ${a}><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>`,
+        sun: `<svg ${a}><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>`,
+        week: `<svg ${a}><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="9" y1="4" x2="9" y2="20"/><line x1="15" y1="4" x2="15" y2="20"/></svg>`,
+        cal: `<svg ${a}><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>`,
+        grid: `<svg ${a}><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>`,
+        brief: `<svg ${a}><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>`,
+        check: `<svg ${a}><circle cx="12" cy="12" r="9"/><path d="m9 12 2 2 4-4"/></svg>`,
+        repeat: `<svg ${a}><path d="m17 2 4 4-4 4"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><path d="m7 22-4-4 4-4"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>`,
+        layers: `<svg ${a}><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>`,
+        pen: `<svg ${a}><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>`,
+        star: `<svg ${a}><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>`,
+        target: `<svg ${a}><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg>`,
+        wallet: `<svg ${a}><path d="M21 12V7H5a2 2 0 0 1 0-4h14v4"/><path d="M3 5v14a2 2 0 0 0 2 2h16v-5"/><path d="M18 12a2 2 0 0 0 0 4h4v-4Z"/></svg>`,
+        plane: `<svg ${a}><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>`,
+        house: `<svg ${a}><path d="M3 10.5 12 3l9 7.5"/><path d="M5 10v10h14V10"/><path d="M9 20v-6h6v6"/></svg>`,
+        moon: `<svg ${a}><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>`,
+        heart: `<svg ${a}><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>`,
+        print: `<svg ${a}><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>`,
+        sliders: `<svg ${a}><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="2" y1="14" x2="6" y2="14"/><line x1="10" y1="8" x2="14" y2="8"/><line x1="18" y1="16" x2="22" y2="16"/></svg>`,
+        bulb: `<svg ${a}><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg>`,
+      };
+      return map[name] || '';
+    }
+
+    const DAY_NAMES = ['الأحد', 'الاثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة', 'السبت'];
+    const DAY_SHORT = ['أحد', 'اثنين', 'ثلاثاء', 'أربعاء', 'خميس', 'جمعة', 'سبت'];
+    const GREG_MONTHS = ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'];
+
+    const BLOCK_TYPES = {
+      work:     { label: 'عمل',   bg: 'var(--blk-work-bg)',     bd: 'var(--blk-work-bd)',     tx: 'var(--blk-work-tx)' },
+      appt:     { label: 'موعد',  bg: 'var(--blk-appt-bg)',     bd: 'var(--blk-appt-bd)',     tx: 'var(--blk-appt-tx)' },
+      study:    { label: 'دراسة', bg: 'var(--blk-study-bg)',    bd: 'var(--blk-study-bd)',    tx: 'var(--blk-study-tx)' },
+      personal: { label: 'شخصي',  bg: 'var(--blk-personal-bg)', bd: 'var(--blk-personal-bd)', tx: 'var(--blk-personal-tx)' },
+      family:   { label: 'عائلة', bg: 'var(--blk-family-bg)',   bd: 'var(--blk-family-bd)',   tx: 'var(--blk-family-tx)' },
+      rest:     { label: 'راحة',  bg: 'var(--blk-rest-bg)',     bd: 'var(--blk-rest-bd)',     tx: 'var(--blk-rest-tx)' },
+    };
+
+    const VERSES = [
+      { text: '﴿إِنَّ اللَّهَ مَعَ الصَّابِرِينَ﴾', ref: 'سورة البقرة، الآية 153' },
+      { text: '﴿فَإِنَّ مَعَ الْعُسْرِ يُسْرًا﴾', ref: 'سورة الشرح، الآية 5' },
+      { text: '﴿وَمَن يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ﴾', ref: 'سورة الطلاق، الآية 3' },
+      { text: '﴿وَلَسَوْفَ يُعْطِيكَ رَبُّكَ فَتَرْضَىٰ﴾', ref: 'سورة الضحى، الآية 5' },
+      { text: '﴿رَبِّ اشْرَحْ لِي صَدْرِي وَيَسِّرْ لِي أَمْرِي﴾', ref: 'سورة طه، الآية 25-26' },
+    ];
+
+    const CITIES = [
+      { id: 'jeddah',  name: 'جدة',            lat: 21.4858, lng: 39.1925, tz: 3 },
+      { id: 'makkah',  name: 'مكة المكرمة',    lat: 21.3891, lng: 39.8579, tz: 3 },
+      { id: 'madinah', name: 'المدينة المنورة', lat: 24.5247, lng: 39.5692, tz: 3 },
+      { id: 'riyadh',  name: 'الرياض',         lat: 24.7136, lng: 46.6753, tz: 3 },
+      { id: 'dammam',  name: 'الدمام',         lat: 26.4207, lng: 50.0888, tz: 3 },
+      { id: 'dubai',   name: 'دبي',            lat: 25.2048, lng: 55.2708, tz: 4 },
+      { id: 'kuwait',  name: 'الكويت',         lat: 29.3759, lng: 47.9774, tz: 3 },
+      { id: 'cairo',   name: 'القاهرة',        lat: 30.0444, lng: 31.2357, tz: 2 },
+    ];
+
+    /* =====================================================================
+       DATE, HIJRI, MOON PHASE & PRAYER ENGINE
+       ===================================================================== */
+    function toKey(d) {
+      return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+    }
+    function fromKey(k) {
+      const [y, m, d] = k.split('-').map(Number);
+      return new Date(y, m - 1, d);
+    }
+    function addDays(k, n) {
+      const d = fromKey(k);
+      d.setDate(d.getDate() + n);
+      return toKey(d);
+    }
+    function weekStartOf(k) {
+      const d = fromKey(k);
+      d.setDate(d.getDate() - d.getDay());
+      return toKey(d);
+    }
+    function uid() {
+      return 'id_' + Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
+    }
+    function esc(s) {
+      return String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+    }
+    function minsToDurationAr(totalMin) {
+      const m = Math.round(totalMin || 0);
+      if (m <= 0) return '0 د';
+      const h = Math.floor(m / 60);
+      const r = m % 60;
+      if (h > 0 && r > 0) return `${h} س ${r} د`;
+      if (h > 0) return `${h} س`;
+      return `${r} د`;
+    }
+    function minsTo12(totalMin) {
+      const m = ((Math.round(totalMin) % 1440) + 1440) % 1440;
+      let h = Math.floor(m / 60);
+      const mm = String(m % 60).padStart(2, '0');
+      const p = h >= 12 ? 'م' : 'ص';
+      h = h % 12 || 12;
+      return `${h}:${mm} ${p}`;
+    }
+    function parseTime(str) {
+      if (!str || !str.includes(':')) return 0;
+      const [h, m] = str.split(':').map(Number);
+      return (h || 0) * 60 + (m || 0);
+    }
+
+    function getHijriParts(dateKey) {
+      const off = (state && state.settings && Number(state.settings.hijriOffset)) || 0;
+      const d = fromKey(addDays(dateKey, off));
+      try {
+        const fmt = new Intl.DateTimeFormat('en-u-ca-islamic-umalqura', { day: 'numeric', month: 'numeric', year: 'numeric' });
+        const parts = fmt.formatToParts(d);
+        const day = Number(parts.find(p => p.type === 'day')?.value || 1);
+        const month = Number(parts.find(p => p.type === 'month')?.value || 1);
+        const year = Number(parts.find(p => p.type === 'year')?.value || 1448);
+        const mFmt = new Intl.DateTimeFormat('ar-SA-u-ca-islamic-umalqura', { month: 'long' });
+        const monthName = mFmt.format(d);
+        return { day, month, year, monthName };
+      } catch {
+        return { day: d.getDate(), month: 1, year: 1448, monthName: 'رجب' };
+      }
+    }
+
+    function getMoonPhase(dateKey) {
+      const d = fromKey(dateKey);
+      const ref = Date.UTC(2000, 0, 6, 18, 14, 0);
+      const synodic = 29.530588853;
+      const days = (Date.UTC(d.getFullYear(), d.getMonth(), d.getDate(), 12) - ref) / 86400000;
+      let phase = ((days % synodic) + synodic) % synodic;
+      const frac = phase / synodic;
+      let label = 'محاق';
+      if (frac < 0.06 || frac >= 0.94) label = 'محاق';
+      else if (frac < 0.22) label = 'هلال متزايد';
+      else if (frac < 0.28) label = 'تربيع أول';
+      else if (frac < 0.46) label = 'أحدب متزايد';
+      else if (frac < 0.54) label = 'بدر';
+      else if (frac < 0.72) label = 'أحدب متناقص';
+      else if (frac < 0.78) label = 'تربيع أخير';
+      else label = 'هلال متناقص';
+
+      const illum = Math.round((1 - Math.cos(2 * Math.PI * frac)) * 50);
+      const color = illum > 15 ? '#e0b84f' : '#9aa5b8';
+      const svg = `<svg width="16" height="16" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="${illum > 50 ? color : '#3c4960'}"/><path d="M12 2a10 10 0 0 1 0 20A${Math.abs(10 * Math.cos(2*Math.PI*frac)).toFixed(1)} 10 0 0 ${frac < 0.5 ? 1 : 0} 12 2z" fill="${illum > 50 ? '#3c4960' : color}"/></svg>`;
+      return { label, frac, illum, svg };
+    }
+
+    function getPrayerTimes(dateKey) {
+      const city = CITIES.find(c => c.id === (state.settings.cityId || 'jeddah')) || CITIES[0];
+      const d = fromKey(dateKey);
+      const d2r = x => x * Math.PI / 180;
+      const r2d = x => x * 180 / Math.PI;
+      const fix = (v, m) => v - m * Math.floor(v / m);
+      let y = d.getFullYear(), mo = d.getMonth() + 1;
+      if (mo <= 2) { y -= 1; mo += 12; }
+      const A = Math.floor(y / 100);
+      const B = 2 - A + Math.floor(A / 4);
+      const jd = Math.floor(365.25 * (y + 4716)) + Math.floor(30.6001 * (mo + 1)) + d.getDate() + B - 1524.5 - city.lng / 360;
+      const D = jd - 2451545.0;
+      const g = fix(357.529 + 0.98560028 * D, 360);
+      const q = fix(280.459 + 0.98564736 * D, 360);
+      const L = fix(q + 1.915 * Math.sin(d2r(g)) + 0.02 * Math.sin(d2r(2 * g)), 360);
+      const e = 23.439 - 0.00000036 * D;
+      const RA = r2d(Math.atan2(Math.cos(d2r(e)) * Math.sin(d2r(L)), Math.cos(d2r(L)))) / 15;
+      const eqT = q / 15 - fix(RA, 24);
+      const decl = r2d(Math.asin(Math.sin(d2r(e)) * Math.sin(d2r(L))));
+      const mid = fix(12 - eqT + city.tz - city.lng / 15, 24);
+      const tAng = (ang, morn) => {
+        const cosH = (Math.sin(d2r(ang)) - Math.sin(d2r(city.lat)) * Math.sin(d2r(decl))) / (Math.cos(d2r(city.lat)) * Math.cos(d2r(decl)));
+        if (cosH > 1 || cosH < -1) return mid;
+        const H = r2d(Math.acos(cosH)) / 15;
+        return morn ? mid - H : mid + H;
+      };
+      const asrAng = r2d(Math.atan(1 / (1 + Math.tan(d2r(Math.abs(city.lat - decl))))));
+      const maghrib = Math.round(fix(tAng(-0.833, false), 24) * 60);
+      return {
+        fajr: Math.round(fix(tAng(-18.5, true), 24) * 60),
+        dhuhr: Math.round(mid * 60) + 2,
+        asr: Math.round(fix(tAng(asrAng, false), 24) * 60),
+        maghrib,
+        isha: maghrib + 90,
+      };
+    }
+
+    function renderDualCalendarCard(dateKey) {
+      const d = fromKey(dateKey);
+      const h = getHijriParts(dateKey);
+      const moon = getMoonPhase(dateKey);
+      return `
+        <div class="dual-cal">
+          <div class="dual-cal-head">
+            <span class="binder-dot"></span>
+            <span>${DAY_NAMES[d.getDay()]}</span>
+            <span class="binder-dot"></span>
+          </div>
+          <div class="dual-cal-body">
+            <div>
+              <div class="dual-cal-day tabular">${h.day}</div>
+              <div class="dual-cal-month">${h.monthName}</div>
+              <div class="dual-cal-year tabular">${h.year} هـ</div>
+            </div>
+            <div class="dual-cal-div"></div>
+            <div>
+              <div class="dual-cal-day tabular">${d.getDate()}</div>
+              <div class="dual-cal-month">${GREG_MONTHS[d.getMonth()]}</div>
+              <div class="dual-cal-year tabular">${d.getFullYear()} م</div>
+            </div>
+          </div>
+          <div class="dual-cal-moon">
+            ${moon.svg}
+            <span>${moon.label}</span>
+          </div>
+        </div>
+      `;
+    }
+
+    /* =====================================================================
+       SCENIC SVG BANNERS
+       ===================================================================== */
+    const BANNERS = [
+      { id: 'desert', name: 'مخيم الصحراء' },
+      { id: 'mountains', name: 'جبال الضباب' },
+      { id: 'sea', name: 'شروق البحر' },
+      { id: 'desk', name: 'نافذة المكتب' },
+    ];
+
+    function getBannerMarkup() {
+      if (state.settings.customBannerDataUrl) {
+        return `<img src="${state.settings.customBannerDataUrl}" alt="بانر شخصي" />`;
+      }
+      const b = state.settings.bannerId || 'desert';
+      if (b === 'mountains') {
+        return `<svg viewBox="0 0 1000 220" preserveAspectRatio="xMidYMid slice">
+          <defs><linearGradient id="mg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#f5ecd6"/><stop offset="100%" stop-color="#b8c9dc"/></linearGradient></defs>
+          <rect width="1000" height="220" fill="url(#mg)"/>
+          <circle cx="800" cy="60" r="28" fill="#fff8df" opacity="0.9"/>
+          <path d="M0 175 L180 95 L340 160 L530 70 L740 155 L920 85 L1000 130 L1000 220 L0 220 Z" fill="#6b809c" opacity="0.55"/>
+          <path d="M0 190 L220 120 L420 185 L650 110 L860 175 L1000 135 L1000 220 L0 220 Z" fill="#3c4f6b" opacity="0.8"/>
+          <path d="M0 205 Q300 180 600 202 T1000 195 L1000 220 L0 220 Z" fill="#263349"/>
+        </svg>`;
+      }
+      if (b === 'sea') {
+        return `<svg viewBox="0 0 1000 220" preserveAspectRatio="xMidYMid slice">
+          <defs><linearGradient id="sg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#f9edd5"/><stop offset="65%" stop-color="#d8e3ed"/><stop offset="100%" stop-color="#3c5578"/></linearGradient></defs>
+          <rect width="1000" height="220" fill="url(#sg)"/>
+          <circle cx="500" cy="138" r="36" fill="#f3cb78" opacity="0.85"/>
+          <rect x="0" y="138" width="1000" height="82" fill="#2e4566"/>
+          <ellipse cx="500" cy="152" rx="90" ry="6" fill="#f3cb78" opacity="0.5"/>
+          <ellipse cx="500" cy="168" rx="58" ry="4" fill="#f3cb78" opacity="0.35"/>
+          <ellipse cx="500" cy="184" rx="34" ry="3" fill="#f3cb78" opacity="0.25"/>
+        </svg>`;
+      }
+      if (b === 'desk') {
+        return `<svg viewBox="0 0 1000 220" preserveAspectRatio="xMidYMid slice">
+          <rect width="1000" height="220" fill="#efe9da"/>
+          <rect x="260" y="20" width="480" height="150" rx="12" fill="#d9e3ee" stroke="#2e3f66" stroke-width="6"/>
+          <line x1="500" y1="20" x2="500" y2="170" stroke="#2e3f66" stroke-width="5"/>
+          <circle cx="420" cy="68" r="18" fill="#f5d78e"/>
+          <rect x="0" y="170" width="1000" height="50" fill="#2e3f66"/>
+          <rect x="640" y="140" width="38" height="30" rx="5" fill="#f7f1e0"/>
+          <path d="M678 148 q14 0 14 8 t-14 8" fill="none" stroke="#f7f1e0" stroke-width="4"/>
+          <rect x="330" y="150" width="110" height="20" rx="4" fill="#c9a24b"/>
+        </svg>`;
+      }
+      // Default: Desert Tent & Campfire matching user's screenshot
+      return `<svg viewBox="0 0 1000 220" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="dSky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#f8f2e0"/>
+            <stop offset="65%" stop-color="#d7dde3"/>
+            <stop offset="100%" stop-color="#96a3b5"/>
+          </linearGradient>
+          <radialGradient id="fireGlow" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ffcf5c" stop-opacity="0.75"/>
+            <stop offset="100%" stop-color="#ffcf5c" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <rect width="1000" height="220" fill="url(#dSky)"/>
+        <path d="M0 175 Q220 120 480 155 T1000 135 L1000 220 L0 220 Z" fill="#a8b4c4" opacity="0.65"/>
+        <path d="M0 190 Q280 150 560 182 T1000 165 L1000 220 L0 220 Z" fill="#4f6078"/>
+        <path d="M0 202 Q360 188 680 204 T1000 196 L1000 220 L0 220 Z" fill="#293850"/>
+        <!-- Glowing Campfire -->
+        <circle cx="520" cy="184" r="56" fill="url(#fireGlow)"/>
+        <path d="M520 168 q9 13 0 22 q-9 -9 0 -22 z" fill="#ffcf5c"/>
+        <line x1="506" y1="194" x2="534" y2="190" stroke="#1e2736" stroke-width="4" stroke-linecap="round"/>
+        <line x1="508" y1="190" x2="532" y2="195" stroke="#1e2736" stroke-width="4" stroke-linecap="round"/>
+        <!-- Bedouin Tent Silhouette -->
+        <g transform="translate(170, 128)">
+          <line x1="-22" y1="68" x2="18" y2="30" stroke="#1f2a3d" stroke-width="2"/>
+          <line x1="258" y1="68" x2="218" y2="30" stroke="#1f2a3d" stroke-width="2"/>
+          <path d="M10 68 L22 28 Q70 22 100 0 Q130 22 178 28 L220 28 L234 68 Z" fill="#1e293b"/>
+          <polygon points="95,68 118,32 141,68" fill="#d4af55" opacity="0.85"/>
+          <line x1="20" y1="62" x2="220" y2="62" stroke="#d4af55" stroke-width="3" stroke-dasharray="10 8"/>
+        </g>
+      </svg>`;
+    }
+
+    /* =====================================================================
+       STATE, SEED DEMO DATA & PERSISTENCE
+       ===================================================================== */
+    function defaultState() {
+      const today = toKey(new Date());
+      const yest = addDays(today, -1);
+      const d2 = addDays(today, -2);
+      const d4 = addDays(today, -4);
+      const d5 = addDays(today, -5);
+      const wStart = weekStartOf(today);
+
+      return {
+        version: 1,
+        theme: 'light',
+        settings: {
+          autoTheme: false,
+          hijriOffset: 0,
+          cityId: 'jeddah',
+          bannerId: 'desert',
+          customBannerDataUrl: '',
+          workDailyGoalMin: 120,
+          verseIndex: 0,
+        },
+        futureLetter: {
+          text: 'يا نفسي في مطلع العام الجديد…\nأتمنى أن تكوني أكثر هدوءاً وثباتاً، فخورة بالخطوات الصغيرة قبل الكبيرة.',
+          year: 2027,
+        },
+        prayerLogs: { [today]: { fajr: true, dhuhr: true } },
+        priorities: {
+          [today]: [
+            { id: uid(), text: 'إنهاء عرض المشروع', done: true, isDemo: true },
+            { id: uid(), text: 'مراجعة ميزانية الشهر', done: false, isDemo: true },
+            { id: uid(), text: 'نصف ساعة مشي', done: false, isDemo: true },
+          ],
+        },
+        tasks: [
+          { id: uid(), title: 'تصوير منتج جديد', dueDate: today, done: false, projectId: 'p_store', isDemo: true },
+          { id: uid(), title: 'الرد على رسائل العملاء', dueDate: today, done: true, projectId: null, isDemo: true },
+          { id: uid(), title: 'شراء مستلزمات المنزل', dueDate: today, done: false, projectId: null, isDemo: true },
+          { id: uid(), title: 'تأكيد موعد الأسنان', dueDate: today, done: false, projectId: null, isDemo: true },
+          { id: uid(), title: 'ترتيب المكتب', dueDate: today, done: false, projectId: null, isDemo: true },
+          { id: uid(), title: 'شراء عطر للسيارة', dueDate: d5, done: false, projectId: null, isDemo: true },
+          { id: uid(), title: 'إعادة الكتاب المستعار', dueDate: d4, done: false, projectId: null, isDemo: true },
+        ],
+        blocks: [
+          { id: uid(), title: 'عمل مركّز دون هاتف', type: 'work', start: '08:00', end: '10:00', date: today, repeatDays: [], isDemo: true },
+          { id: uid(), title: 'اجتماع الفريق', type: 'appt', start: '10:30', end: '11:30', date: today, repeatDays: [], isDemo: true },
+          { id: uid(), title: 'غداء واستراحة', type: 'rest', start: '13:00', end: '14:00', date: today, repeatDays: [], isDemo: true },
+          { id: uid(), title: 'وقت العائلة', type: 'family', start: '20:00', end: '21:00', date: today, repeatDays: [], isDemo: true },
+        ],
+        routines: [
+          { id: 'r_morn', title: 'روتين الصباح', start: '06:30', end: '07:15', isDemo: true, steps: [
+            { id: 's1', text: 'صلاة الفجر والأذكار', done: { [today]: true } },
+            { id: 's2', text: 'كوب ماء دافئ', done: { [today]: true } },
+            { id: 's3', text: 'مراجعة أولويات اليوم', done: { [today]: true } },
+            { id: 's4', text: 'فطور خفيف', done: {} },
+            { id: 's5', text: 'إطالة 5 دقائق', done: {} },
+          ]},
+          { id: 'r_eve', title: 'روتين المساء', start: '21:30', end: '22:10', isDemo: true, steps: [
+            { id: 'e1', text: 'ترتيب سريع للمكتب', done: {} },
+            { id: 'e2', text: 'مراجعة مصاريف اليوم', done: {} },
+            { id: 'e3', text: 'تجهيز خطة الغد', done: {} },
+          ]},
+        ],
+        projects: [
+          { id: 'p_store', title: 'إطلاق المتجر الإلكتروني', status: 'جاري', deadline: addDays(today, 20), isDemo: true },
+          { id: 'p_brand', title: 'تطوير الهوية البصرية', status: 'تخطيط', deadline: addDays(today, 35), isDemo: true },
+        ],
+        ideas: [
+          { id: uid(), text: 'تنظيم حملة محتوى قصيرة لنهاية الشهر', date: today, sorted: false, isDemo: true },
+          { id: uid(), text: 'إضافة باقة منتجات موسمية', date: yest, sorted: false, isDemo: true },
+          { id: uid(), text: 'تخصيص ساعة أسبوعية لمراجعة الأهداف المالية', date: d2, sorted: false, isDemo: true },
+        ],
+        workDomains: ['إدارة المتجر', 'تصميم ومحتوى', 'تخطيط واستراتيجية', 'مراسلات وعملاء'],
+        workSessions: [
+          { id: uid(), domain: 'إدارة المتجر', durationMin: 70, date: yest, note: 'تحديث أسعار المنتجات الجديدة', isDemo: true },
+          { id: uid(), domain: 'تصميم ومحتوى', durationMin: 65, date: d2, note: 'تجهيز قوالب العرض الأسبوعي', isDemo: true },
+          { id: uid(), domain: 'تخطيط واستراتيجية', durationMin: 50, date: d4, note: 'وضع خطة الربع الأول', isDemo: true },
+          { id: uid(), domain: 'مراسلات وعملاء', durationMin: 40, date: today, note: 'متابعة الطلبات والاستفسارات', isDemo: true },
+        ],
+        habits: [
+          { id: 'h1', title: 'الصلاة في وقتها', pinned: true, isDemo: true, logs: { [today]: true, [yest]: true } },
+          { id: 'h2', title: 'ورد القرآن', pinned: true, isDemo: true, logs: { [today]: true, [yest]: true } },
+          { id: 'h3', title: 'المشي', pinned: true, isDemo: true, logs: { [today]: true } },
+          { id: 'h4', title: 'القراءة', pinned: false, isDemo: true, logs: { [yest]: true } },
+          { id: 'h5', title: 'النوم المبكر', pinned: false, isDemo: true, logs: { [yest]: true } },
+        ],
+        weeklyNotes: { [wStart]: 'قبل نهاية الأسبوع: تأكيد موعد الأسنان، ومراجعة قائمة المهام المعلّقة.' },
+        weeklyFocus: { [wStart]: { text: 'إنجاز أساسات العمل بهدوء دون تشتت', checklist: [{ id: uid(), text: 'تسليم العرض', done: false }, { id: uid(), text: 'ثلاث جلسات مشي', done: true }] } },
+        yourYear: {
+          proud: 'الالتزام بالتخطيط اليومي وتخصيص وقت واضح للعمل والراحة.',
+          lesson: 'الخطوات الصغيرة المتواصلة أقوى من الحماس المؤقت.',
+          focusWord: 'السكينة والتركيز',
+        },
+        goals: [
+          { id: uid(), title: 'مضاعفة إنتاجية العمل المنظم', category: 'عمل', progress: 45, isDemo: true },
+          { id: uid(), title: 'بناء صندوق طوارئ مريح', category: 'مالي', progress: 35, isDemo: true },
+          { id: uid(), title: 'المشي 4 مرات أسبوعياً', category: 'صحي', progress: 60, isDemo: true },
+        ],
+        finance: {
+          currency: 'ر.س',
+          income: 8000,
+          split: { needs: 50, wants: 30, savings: 20 },
+          ledger: [
+            { id: uid(), type: 'expense', bucket: 'needs', amount: 240, title: 'مقاضي الأسبوع', date: today, isDemo: true },
+            { id: uid(), type: 'savings', bucket: 'savings', amount: 1000, title: 'تحويل لصندوق الطوارئ', date: today, isDemo: true },
+          ],
+          savingsGoals: [
+            { id: uid(), title: 'صندوق الطوارئ', target: 15000, saved: 5200, isDemo: true },
+            { id: uid(), title: 'تطوير معدات العمل', target: 6000, saved: 2100, isDemo: true },
+          ],
+        },
+        travel: {
+          trips: [{ id: uid(), title: 'رحلة استجمام قصيرة', date: addDays(today, 40), budget: 3500, isDemo: true, packing: [{ id: uid(), text: 'الهوية والجواز', done: true }, { id: uid(), text: 'الشاحن والسماعات', done: false }] }],
+        },
+        house: {
+          shopping: [{ id: uid(), text: 'مستلزمات القهوة', done: false, isDemo: true }, { id: uid(), text: 'أدوات تنظيف', done: true, isDemo: true }],
+          chores: [{ id: uid(), text: 'مراجعة فلاتر التكييف', done: false, isDemo: true }],
+        },
+        sleepLogs: {
+          [today]: { bed: '23:30', wake: '06:30', quality: 4, isDemo: true },
+          [yest]:  { bed: '23:45', wake: '06:45', quality: 4, isDemo: true },
+          [d2]:    { bed: '00:15', wake: '06:45', quality: 3, isDemo: true },
+        },
+        healthLogs: {
+          [today]: { water: 5, walkMin: 25, mood: 'هادئ' },
+        },
+      };
+    }
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return defaultState();
+        return { ...defaultState(), ...JSON.parse(raw) };
+      } catch {
+        return defaultState();
+      }
+    }
+
+    function saveState(silent = true) {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        updateTopBadges();
+        if (!silent) showToast('تم الحفظ بنجاح ✓');
+      } catch {
+        showToast('تعذّر الحفظ في المتصفح');
+      }
+    }
+
+    let state = loadState();
+    let ui = {
+      page: 'home',
+      date: toKey(new Date()),
+      weekStart: weekStartOf(toKey(new Date())),
+      monthCursor: new Date().getMonth(),
+      yearCursor: new Date().getFullYear(),
+      yearCalMode: 'greg',
+      workMonth: toKey(new Date()).slice(0, 7),
+      workDomain: state.workDomains[0] || 'إدارة المتجر',
+      workLinkedTask: '',
+      workShowTable: false,
+      searchQuery: '',
+    };
+
+    /* =====================================================================
+       POMODORO WORK TIMER ENGINE (Live with Web Audio Chime)
+       ===================================================================== */
+    let timer = {
+      focusMin: 25,
+      breakMin: 5,
+      mode: 'focus', // 'focus' | 'break'
+      remainingSec: 25 * 60,
+      running: false,
+      interval: null,
+      completedInRound: 0,
+    };
+
+    function playChime() {
+      try {
+        const ctx = new (window.AudioContext || window.webkitAudioContext)();
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(587.33, ctx.currentTime);
+        osc.frequency.exponentialRampToValueAtTime(880, ctx.currentTime + 0.18);
+        gain.gain.setValueAtTime(0.18, ctx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.65);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start();
+        osc.stop(ctx.currentTime + 0.66);
+      } catch {}
+    }
+
+    function toggleTimerRun() {
+      if (timer.running) {
+        clearInterval(timer.interval);
+        timer.running = false;
+        render();
+        return;
+      }
+      timer.running = true;
+      timer.interval = setInterval(() => {
+        timer.remainingSec--;
+        if (timer.remainingSec <= 0) {
+          clearInterval(timer.interval);
+          timer.running = false;
+          playChime();
+          if (timer.mode === 'focus') {
+            timer.completedInRound = (timer.completedInRound + 1) % 4;
+            state.workSessions.unshift({
+              id: uid(),
+              domain: ui.workDomain,
+              durationMin: timer.focusMin,
+              date: toKey(new Date()),
+              note: ui.workLinkedTask ? `مرتبط بـ: ${ui.workLinkedTask}` : 'جلسة تركيز عبر المؤقت',
+              isDemo: false,
+            });
+            saveState(true);
+            timer.mode = 'break';
+            timer.remainingSec = timer.breakMin * 60;
+            showToast('أحسنت! تم تسجيل جلسة الشغل — وقت استراحة قصيرة ☕');
+          } else {
+            timer.mode = 'focus';
+            timer.remainingSec = timer.focusMin * 60;
+            showToast('انتهت الاستراحة — جاهز لجلسة جديدة!');
+          }
+          render();
+          return;
+        }
+        const el = document.getElementById('timerDigits');
+        if (el) {
+          const mm = String(Math.floor(timer.remainingSec / 60)).padStart(2, '0');
+          const ss = String(timer.remainingSec % 60).padStart(2, '0');
+          el.textContent = `${mm}:${ss}`;
+        }
+      }, 1000);
+      render();
+    }
+
+    function getReadinessScore() {
+      const today = toKey(new Date());
+      const sl = state.sleepLogs[today];
+      const hl = state.healthLogs[today] || {};
+      let score = 62;
+      if (sl) score += (sl.quality || 3) * 5;
+      if (hl.water) score += Math.min(12, hl.water * 2);
+      if (hl.walkMin) score += Math.min(8, Math.round(hl.walkMin / 5));
+      return Math.min(100, score);
+    }
+
+    /* =====================================================================
+       SIDEBAR, TOP BAR, MODALS & TOAST
+       ===================================================================== */
+    function renderSidebar() {
+      const h = getHijriParts(ui.date);
+      document.getElementById('sbYearGreg').textContent = fromKey(ui.date).getFullYear();
+      document.getElementById('sbYearHijri').textContent = `${h.year} هـ`;
+
+      const container = document.getElementById('sidebarTabs');
+      container.innerHTML = NAV_GROUPS.map((group, gi) => {
+        const items = group.map(t => `
+          <button class="binder-tab ${t.gold ? 'tint-gold' : ''} ${ui.page === t.id ? 'active' : ''}" data-tab="${t.id}">
+            ${svgIcon(t.icon)}
+            <span>${t.label}</span>
+          </button>
+        `).join('');
+        return items + (gi < NAV_GROUPS.length - 1 ? '<div class="nav-gap"></div>' : '');
+      }).join('');
+
+      container.querySelectorAll('.binder-tab').forEach(btn => {
+        btn.onclick = () => {
+          ui.page = btn.dataset.tab;
+          closeDrawer();
+          render();
+          document.getElementById('pageRoot').scrollTop = 0;
+        };
+      });
+
+      const curTab = ALL_TABS.find(t => t.id === ui.page);
+      document.getElementById('mobileTitle').textContent = curTab ? curTab.label : 'بلانر هدوء';
+    }
+
+    function updateTopBadges() {
+      const unsorted = state.ideas.filter(i => !i.sorted).length;
+      document.getElementById('btnUnsortedCount').textContent = `${unsorted} للفرز`;
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove('show'), 2500);
+    }
+
+    function openModal(html) {
+      document.getElementById('modalBox').innerHTML = html;
+      document.getElementById('modalOverlay').classList.add('open');
+    }
+    function closeModal() {
+      document.getElementById('modalOverlay').classList.remove('open');
+      document.getElementById('modalBox').innerHTML = '';
+    }
+    function openDrawer() {
+      document.getElementById('sidebar').classList.add('open');
+      document.getElementById('drawerBackdrop').classList.add('open');
+    }
+    function closeDrawer() {
+      document.getElementById('sidebar').classList.remove('open');
+      document.getElementById('drawerBackdrop').classList.remove('open');
+    }
+
+    function applyTheme() {
+      document.body.classList.toggle('theme-dark', state.theme === 'dark');
+    }
+
+    /* =====================================================================
+       PAGE RENDERERS
+       ===================================================================== */
+    function render() {
+      applyTheme();
+      renderSidebar();
+      updateTopBadges();
+      const root = document.getElementById('pageRoot');
+      switch (ui.page) {
+        case 'home':     root.innerHTML = renderHome(); break;
+        case 'index':    root.innerHTML = renderIndex(); break;
+        case 'daily':    root.innerHTML = renderDaily(); break;
+        case 'weekly':   root.innerHTML = renderWeekly(); break;
+        case 'monthly':  root.innerHTML = renderMonthly(); break;
+        case 'yearly':   root.innerHTML = renderYearly(); break;
+        case 'work':     root.innerHTML = renderWork(); break;
+        case 'habits':   root.innerHTML = renderHabits(); break;
+        case 'routines': root.innerHTML = renderRoutines(); break;
+        case 'projects': root.innerHTML = renderProjects(); break;
+        case 'ideas':    root.innerHTML = renderIdeas(); break;
+        case 'youryear': root.innerHTML = renderYourYear(); break;
+        case 'goals':    root.innerHTML = renderGoals(); break;
+        case 'finance':  root.innerHTML = renderFinance(); break;
+        case 'travel':   root.innerHTML = renderTravel(); break;
+        case 'house':    root.innerHTML = renderHouse(); break;
+        case 'sleep':    root.innerHTML = renderSleep(); break;
+        case 'health':   root.innerHTML = renderHealth(); break;
+        default:         root.innerHTML = renderHome();
+      }
+      bindPageEvents();
+    }
+
+    /* ---------------- 1. HOME (الرئيسية) ---------------- */
+    function renderHome() {
+      const today = toKey(new Date());
+      const hr = new Date().getHours();
+      const greet = hr < 12 ? 'صباح الخير' : 'مساء الخير';
+      const v = VERSES[state.settings.verseIndex % VERSES.length];
+      const pt = getPrayerTimes(today);
+      const plog = state.prayerLogs[today] || {};
+      const hasDemo = state.tasks.some(t => t.isDemo) || state.workSessions.some(s => s.isDemo);
+
+      return `
+        <div class="home-hero">
+          <div>
+            <h1 class="home-greet">${greet}</h1>
+            <p class="home-verse" id="btnNextVerse" title="اضغط لتغيير الآية">${v.text}</p>
+            <div class="home-verse-ref">${v.ref}</div>
+          </div>
+          ${renderDualCalendarCard(today)}
+        </div>
+
+        <div class="banner-wrap">
+          ${getBannerMarkup()}
+          <button class="banner-btn no-print" id="btnChangeBanner">🖼️ تغيير البانر</button>
+        </div>
+
+        <div class="card-gold" style="display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:12px;">
+          <div style="display:flex;align-items:center;gap:12px;">
+            <svg width="42" height="32" viewBox="0 0 42 32"><rect x="1" y="1" width="40" height="30" rx="5" fill="#f3e6c8" stroke="#d2b25c"/><path d="M1 3 L21 18 L41 3" fill="none" stroke="#d2b25c"/><circle cx="21" cy="18" r="4.5" fill="#b85c5c"/></svg>
+            <div>
+              <div style="font-weight:700;font-size:14px;">رسالة إلى أول يوم من ${state.futureLetter.year}</div>
+              <div style="font-size:12px;color:var(--text-muted);">صورة من هذه السنة، ووراءها كلام يظهر في 1 يناير.</div>
+            </div>
+          </div>
+          <button class="btn btn-primary" id="btnOpenLetter">قراءة / كتابة الرسالة</button>
+        </div>
+
+        ${hasDemo ? `
+          <div class="card-soft" style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px;font-size:12.5px;color:var(--text-muted);">
+            <span>هذه أمثلة واقعية لفهم البلنر. الأيام والأشهر الماضية مكتوبة ويمكن تصفحها، ومسحها لا يمس ما يُكتب خلالهما.</span>
+            <button class="btn btn-sm" id="btnClearDemo">مسح الأمثلة</button>
+          </div>
+        ` : ''}
+
+        <!-- Subtle Below-the-Fold Compact Strip -->
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;">
+          <div class="card" style="padding:14px;">
+            <div style="font-size:12px;font-weight:700;color:var(--text-muted);margin-bottom:8px;">مواعيد الصلاة اليوم</div>
+            <div style="display:flex;justify-content:space-between;gap:4px;text-align:center;">
+              ${[['fajr','الفجر'],['dhuhr','الظهر'],['asr','العصر'],['maghrib','المغرب'],['isha','العشاء']].map(([k,lbl]) => `
+                <button data-home-prayer="${k}" style="flex:1;padding:6px 2px;border-radius:8px;border:1px solid ${plog[k]?'var(--navy)':'var(--border)'};background:${plog[k]?'var(--navy-soft)':'var(--surface-soft)'};color:var(--text);cursor:pointer;font-family:inherit;">
+                  <div style="font-size:10px;font-weight:700;">${lbl}</div>
+                  <div style="font-size:10px;color:var(--text-muted);margin-top:2px;" class="tabular">${minsTo12(pt[k]).replace(' ص','').replace(' م','')}</div>
+                </button>
+              `).join('')}
+            </div>
+          </div>
+          <button class="card" data-jump="daily" style="text-align:right;cursor:pointer;padding:14px;">
+            <div style="font-size:12px;color:var(--text-muted);">انتقال سريع</div>
+            <div style="font-weight:700;font-size:15px;margin-top:4px;">خطة اليوم ←</div>
+          </button>
+          <button class="card" data-jump="work" style="text-align:right;cursor:pointer;padding:14px;">
+            <div style="font-size:12px;color:var(--text-muted);">استوديو التركيز</div>
+            <div style="font-weight:700;font-size:15px;margin-top:4px;">الشغل والبومودورو ←</div>
+          </button>
+          <button class="card" data-jump="habits" style="text-align:right;cursor:pointer;padding:14px;">
+            <div style="font-size:12px;color:var(--text-muted);">متابعة الالتزام</div>
+            <div style="font-weight:700;font-size:15px;margin-top:4px;">العادات اليومية ←</div>
+          </button>
+        </div>
+      `;
+    }
+
+    /* ---------------- 2. INDEX (الفهرس) ---------------- */
+    function renderIndex() {
+      const q = ui.searchQuery.trim().toLowerCase();
+      const matchedTasks = q ? state.tasks.filter(t => t.title.toLowerCase().includes(q)) : [];
+      const matchedIdeas = q ? state.ideas.filter(i => i.text.toLowerCase().includes(q)) : [];
+      const counts = {
+        daily: state.tasks.filter(t => t.dueDate === toKey(new Date())).length + ' مهام اليوم',
+        work: state.workSessions.length + ' جلسات شغل',
+        habits: state.habits.length + ' عادات',
+        projects: state.projects.length + ' مشاريع',
+        ideas: state.ideas.filter(i => !i.sorted).length + ' للفرز',
+        goals: state.goals.length + ' أهداف',
+        finance: state.finance.ledger.length + ' حركات',
+      };
+      return `
+        <div class="page-header">
+          <div><h1 class="page-title">الفهرس <span class="page-subtitle-en">Index</span></h1></div>
+          <input type="text" class="input" id="indexSearch" value="${esc(ui.searchQuery)}" placeholder="ابحث في المهام والأفكار..." style="max-width:260px;" />
+        </div>
+        ${q ? `
+          <div class="card" style="margin-bottom:16px;">
+            <h3 style="margin:0 0 10px 0;font-size:14px;">نتائج البحث</h3>
+            ${matchedTasks.length === 0 && matchedIdeas.length === 0 ? `<p style="font-size:13px;color:var(--text-muted);margin:0;">لا توجد نتائج مطابقة.</p>` : ''}
+            ${matchedTasks.map(t => `<div style="padding:6px 0;border-bottom:1px solid var(--border);font-size:13px;">☑ ${esc(t.title)}</div>`).join('')}
+            ${matchedIdeas.map(i => `<div style="padding:6px 0;border-bottom:1px solid var(--border);font-size:13px;">💡 ${esc(i.text)}</div>`).join('')}
+          </div>
+        ` : ''}
+        <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(175px,1fr));gap:12px;">
+          ${ALL_TABS.filter(t => t.id !== 'index').map(t => `
+            <button class="card" data-jump="${t.id}" style="text-align:right;cursor:pointer;display:flex;flex-direction:column;gap:8px;">
+              <span style="width:34px;height:34px;border-radius:10px;background:var(--navy-soft);color:var(--navy);display:inline-flex;align-items:center;justify-content:center;">${svgIcon(t.icon)}</span>
+              <span style="font-weight:700;font-size:14px;">${t.label}</span>
+              ${counts[t.id] ? `<span style="font-size:11.5px;color:var(--text-muted);">${counts[t.id]}</span>` : ''}
+            </button>
+          `).join('')}
+        </div>
+      `;
+    }
+
+    /* ---------------- 3. DAILY PLAN (خطة اليوم) ---------------- */
+    function renderDaily() {
+      const dk = ui.date;
+      const d = fromKey(dk);
+      const h = getHijriParts(dk);
+      const prios = state.priorities[dk] || [
+        { id: uid(), text: '', done: false },
+        { id: uid(), text: '', done: false },
+        { id: uid(), text: '', done: false },
+      ];
+      const dayTasks = state.tasks.filter(t => t.dueDate === dk);
+      const doneCount = dayTasks.filter(t => t.done).length;
+      const pct = dayTasks.length ? Math.round((doneCount / dayTasks.length) * 100) : 0;
+      const overdue = state.tasks.filter(t => !t.done && t.dueDate < dk);
+
+      const dow = d.getDay();
+      const dayBlocks = state.blocks.filter(b => b.date === dk || (Array.isArray(b.repeatDays) && b.repeatDays.includes(dow)));
+      const now = new Date();
+      const isToday = dk === toKey(now);
+      const nowMin = now.getHours() * 60 + now.getMinutes();
+      const startHour = 5, endHour = 23, rowH = 54;
+
+      return `
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">خطة اليوم <span class="page-subtitle-en">Daily Plan</span></h1>
+            <p class="page-date-sub">${DAY_NAMES[d.getDay()]} ${d.getDate()} ${GREG_MONTHS[d.getMonth()]} ${d.getFullYear()}، يوافق ${h.day} ${h.monthName} ${h.year} هـ</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;" class="no-print">
+            <div style="display:flex;align-items:center;border:1px solid var(--border);border-radius:10px;background:var(--surface);overflow:hidden;">
+              <button class="btn" id="btnPrevDay" style="border:none;border-radius:0;">›</button>
+              <button class="btn" id="btnGoToday" style="border:none;border-radius:0;font-weight:700;">اليوم</button>
+              <button class="btn" id="btnNextDay" style="border:none;border-radius:0;">‹</button>
+            </div>
+            <input type="date" class="input" id="dailyDatePicker" value="${dk}" style="width:auto;" />
+          </div>
+        </div>
+
+        <div class="daily-grid">
+          <!-- RIGHT COLUMN (in RTL): Calendar + Timeline -->
+          <div style="display:flex;flex-direction:column;gap:14px;">
+            <div style="display:flex;justify-content:center;">${renderDualCalendarCard(dk)}</div>
+
+            <div>
+              <div style="display:flex;align-items:center;justify-content:space-between;">
+                <h2 style="margin:0;font-size:17px;font-weight:700;">الجدول الزمني</h2>
+                <button class="btn btn-sm btn-primary no-print" id="btnNewBlock">+ كتلة جديدة</button>
+              </div>
+              <div class="timeline-box">
+                ${Array.from({ length: endHour - startHour + 1 }, (_, i) => {
+                  const hr = startHour + i;
+                  const lbl = hr === 12 ? '12 م' : hr > 12 ? `${hr - 12} م` : `${hr} ص`;
+                  return `<div class="tl-row"><div class="tl-hour-lbl tabular">${lbl}</div><div class="tl-slot" data-hour="${hr}"></div></div>`;
+                }).join('')}
+
+                <div class="tl-blocks-layer">
+                  ${state.routines.map(r => {
+                    const sm = parseTime(r.start), em = parseTime(r.end);
+                    const top = ((sm - startHour * 60) / 60) * rowH;
+                    const ht = Math.max(28, ((em - sm) / 60) * rowH);
+                    const doneSteps = r.steps.filter(s => s.done && s.done[dk]).length;
+                    return `
+                      <div class="tl-block" data-jump="routines" style="top:${top}px;height:${ht}px;background:var(--blk-rest-bg);border-color:var(--blk-rest-bd);color:var(--blk-rest-tx);">
+                        <div style="font-weight:700;">≡ ${esc(r.title)} <span style="font-weight:400;font-size:11px;margin-right:6px;">${minsTo12(sm)} – ${minsTo12(em)}</span></div>
+                        <span style="font-size:11px;font-weight:700;">${doneSteps} من ${r.steps.length}</span>
+                      </div>
+                    `;
+                  }).join('')}
+
+                  ${dayBlocks.map(b => {
+                    const sm = parseTime(b.start), em = parseTime(b.end);
+                    const top = ((sm - startHour * 60) / 60) * rowH;
+                    const ht = Math.max(30, ((em - sm) / 60) * rowH);
+                    const bt = BLOCK_TYPES[b.type] || BLOCK_TYPES.work;
+                    return `
+                      <div class="tl-block" draggable="true" data-block-id="${b.id}" style="top:${top}px;height:${ht}px;background:${bt.bg};border-color:${bt.bd};color:${bt.tx};">
+                        <div>
+                          <div style="font-weight:700;">${esc(b.title)}</div>
+                          <div style="font-size:10.5px;opacity:0.85;">${minsTo12(sm)} – ${minsTo12(em)}</div>
+                        </div>
+                        <span style="opacity:0.55;font-size:12px;">⋮⋮</span>
+                      </div>
+                    `;
+                  }).join('')}
+
+                  ${isToday && nowMin >= startHour * 60 && nowMin <= (endHour + 1) * 60 ? `
+                    <div class="tl-now-line" style="top:${((nowMin - startHour * 60) / 60) * rowH}px;">
+                      <span class="tl-now-pill tabular">${minsTo12(nowMin)}</span>
+                    </div>
+                  ` : ''}
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- LEFT COLUMN (in RTL): Priorities + Tasks + Overdue -->
+          <div style="display:flex;flex-direction:column;gap:16px;">
+            <div class="card">
+              <h2 style="margin:0 0 12px 0;font-size:17px;font-weight:700;">أهم 3 أولويات</h2>
+              ${[0,1,2].map(idx => {
+                const p = prios[idx] || { id: uid(), text: '', done: false };
+                return `
+                  <div style="display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:${idx<2?'1px solid var(--border)':'none'};">
+                    <span class="tabular" style="font-weight:700;color:var(--gold);width:16px;">${idx + 1}</span>
+                    <input type="text" data-prio-idx="${idx}" value="${esc(p.text)}" placeholder="اكتب أولوية..." style="flex:1;border:none;background:transparent;color:var(--text);font-family:inherit;font-size:13.5px;outline:none;${p.done?'text-decoration:line-through;opacity:0.6;':''}" />
+                    <button class="chk-sq ${p.done?'checked':''}" data-prio-toggle="${idx}">${p.done?'✓':''}</button>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+
+            <div class="card">
+              <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;">
+                <h2 style="margin:0;font-size:17px;font-weight:700;">قائمة المهام</h2>
+                <span style="font-size:12px;color:var(--text-muted);" class="tabular">${doneCount} من ${dayTasks.length}</span>
+              </div>
+              <div class="progress-track" style="margin-bottom:12px;"><div class="progress-fill" style="width:${pct}%;"></div></div>
+
+              <div>
+                ${dayTasks.map(t => {
+                  const proj = t.projectId ? state.projects.find(p => p.id === t.projectId) : null;
+                  return `
+                    <div style="display:flex;align-items:center;gap:9px;padding:9px 0;border-bottom:1px solid var(--border);">
+                      <button class="chk-round ${t.done?'checked':''}" data-task-toggle="${t.id}">${t.done?'✓':''}</button>
+                      <div style="flex:1;min-width:0;">
+                        <div style="font-size:13.5px;${t.done?'text-decoration:line-through;opacity:0.55;':''}">${esc(t.title)}</div>
+                        ${proj ? `<div style="font-size:11px;color:var(--text-muted);">↻ ${esc(proj.title)}</div>` : ''}
+                      </div>
+                      <button class="btn btn-sm no-print" title="تأجيل للغد" data-task-tomorrow="${t.id}" style="padding:3px 6px;">◔</button>
+                      <button class="btn btn-sm no-print" title="حذف" data-task-del="${t.id}" style="padding:3px 7px;color:var(--text-muted);">×</button>
+                    </div>
+                  `;
+                }).join('')}
+              </div>
+
+              <div style="display:flex;gap:8px;margin-top:12px;" class="no-print">
+                <input type="text" class="input" id="inlineTaskInput" placeholder="+ إضافة مهمة..." />
+                <button class="btn btn-primary" id="btnInlineAddTask">إضافة</button>
+              </div>
+              <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap;" class="no-print">
+                <button class="pill-btn" id="btnOpenWheel">◉ عجلة المهام</button>
+              </div>
+            </div>
+
+            ${overdue.length > 0 ? `
+              <div class="card-soft">
+                <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;">
+                  <h3 style="margin:0;font-size:14.5px;font-weight:700;">تنتظر موعدًا</h3>
+                  <span style="font-size:12px;font-weight:700;color:var(--navy);">${overdue.length}</span>
+                </div>
+                ${overdue.map(t => `
+                  <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 0;border-bottom:1px solid var(--border);">
+                    <div>
+                      <div style="font-size:13px;font-weight:600;">${esc(t.title)}</div>
+                      <div style="font-size:11px;color:var(--text-muted);">لم تكتمل، ${t.dueDate}</div>
+                    </div>
+                    <button class="btn btn-sm" data-pull-today="${t.id}">+ اليوم</button>
+                  </div>
+                `).join('')}
+              </div>
+            ` : ''}
+          </div>
+        </div>
+      `;
+    }
+
+    /* ---------------- 4. WEEKLY SPREAD (الأسبوع) ---------------- */
+    function renderWeekly() {
+      const ws = ui.weekStart;
+      const days = Array.from({ length: 7 }, (_, i) => addDays(ws, i));
+      const today = toKey(new Date());
+      const hStart = getHijriParts(days[0]), hEnd = getHijriParts(days[6]);
+      const wf = state.weeklyFocus[ws] || { text: '', checklist: [] };
+      const allWeekTasks = state.tasks.filter(t => days.includes(t.dueDate));
+      const weekDone = allWeekTasks.filter(t => t.done).length;
+      const pct = allWeekTasks.length ? Math.round((weekDone / allWeekTasks.length) * 100) : 0;
+
+      return `
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">التخطيط الأسبوعي <span class="page-subtitle-en">Weekly Spread</span></h1>
+            <p class="page-date-sub">${fromKey(days[0]).getDate()} ${GREG_MONTHS[fromKey(days[0]).getMonth()]} – ${fromKey(days[6]).getDate()} ${GREG_MONTHS[fromKey(days[6]).getMonth()]} ${fromKey(days[6]).getFullYear()}، يوافق ${hStart.day} ${hStart.monthName} – ${hEnd.day} ${hEnd.monthName} ${hEnd.year} هـ</p>
+          </div>
+          <div style="display:flex;align-items:center;border:1px solid var(--border);border-radius:10px;background:var(--surface);" class="no-print">
+            <button class="btn" id="btnPrevWeek" style="border:none;">›</button>
+            <button class="btn" id="btnThisWeek" style="border:none;font-weight:700;">هذا الأسبوع</button>
+            <button class="btn" id="btnNextWeek" style="border:none;">‹</button>
+          </div>
+        </div>
+
+        <div class="week-grid" style="margin-bottom:16px;">
+          ${days.map((dk, i) => {
+            const d = fromKey(dk);
+            const h = getHijriParts(dk);
+            const tList = state.tasks.filter(t => t.dueDate === dk);
+            const bList = state.blocks.filter(b => b.date === dk);
+            return `
+              <div class="day-card ${dk === today ? 'is-today' : ''}">
+                <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--border);padding-bottom:6px;">
+                  <div>
+                    <div style="font-weight:700;font-size:13.5px;">${DAY_NAMES[i]}</div>
+                    <div style="font-size:10.5px;color:var(--text-muted);">${h.day} ${h.monthName}</div>
+                  </div>
+                  <button data-goto-day="${dk}" style="font-size:20px;font-weight:700;background:none;border:none;color:var(--navy-dark);cursor:pointer;" class="tabular">${d.getDate()}</button>
+                </div>
+                ${bList.slice(0,3).map(b => {
+                  const bt = BLOCK_TYPES[b.type] || BLOCK_TYPES.work;
+                  return `<div style="font-size:10.5px;padding:3px 6px;border-radius:6px;background:${bt.bg};color:${bt.tx};white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${esc(b.title)}</div>`;
+                }).join('')}
+                <div style="flex:1;display:flex;flex-direction:column;gap:4px;">
+                  ${tList.map(t => `
+                    <div style="display:flex;align-items:center;gap:6px;font-size:12px;">
+                      <button class="chk-round ${t.done?'checked':''}" data-task-toggle="${t.id}" style="width:16px;height:16px;min-width:16px;font-size:10px;">${t.done?'✓':''}</button>
+                      <span style="${t.done?'text-decoration:line-through;opacity:0.55;':''}overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${esc(t.title)}</span>
+                    </div>
+                  `).join('')}
+                </div>
+                <button class="btn btn-sm no-print" data-add-task-day="${dk}" style="width:100%;font-size:11px;">+ إضافة مهمة</button>
+              </div>
+            `;
+          }).join('')}
+
+          <div class="day-card is-focus">
+            <div style="font-weight:700;font-size:14px;border-bottom:1px solid var(--border-gold);padding-bottom:6px;">تركيز الأسبوع</div>
+            <textarea class="input" id="weeklyFocusText" rows="3" placeholder="ما أهم تركيز لهذا الأسبوع؟" style="background:transparent;border-color:var(--border-gold);resize:none;">${esc(wf.text)}</textarea>
+            <div style="font-size:11.5px;font-weight:700;margin-top:4px;">إغلاق المهام المعلّقة</div>
+            <div style="display:flex;flex-direction:column;gap:4px;">
+              ${(wf.checklist || []).map((c, ci) => `
+                <div style="display:flex;align-items:center;gap:6px;font-size:12px;">
+                  <button class="chk-sq ${c.done?'checked':''}" data-wf-toggle="${ci}" style="width:16px;height:16px;min-width:16px;font-size:10px;">${c.done?'✓':''}</button>
+                  <span style="${c.done?'text-decoration:line-through;opacity:0.55;':''}">${esc(c.text)}</span>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-bottom:16px;">
+          <div style="display:flex;justify-content:space-between;font-size:13px;font-weight:700;margin-bottom:6px;">
+            <span>إنجاز الأسبوع</span>
+            <span class="tabular">${weekDone} من ${allWeekTasks.length}</span>
+          </div>
+          <div class="progress-track"><div class="progress-fill" style="width:${pct}%;"></div></div>
+        </div>
+
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;">
+          <div class="card" style="overflow-x:auto;">
+            <h3 style="margin:0 0 10px 0;font-size:15px;">عادات الأسبوع</h3>
+            <table style="width:100%;border-collapse:collapse;font-size:12px;">
+              <thead>
+                <tr>
+                  <th style="text-align:right;padding:4px;">العادة</th>
+                  ${days.map((dk, i) => `<th style="text-align:center;padding:4px;font-size:10px;">${DAY_SHORT[i]}<br/>${fromKey(dk).getDate()}</th>`).join('')}
+                </tr>
+              </thead>
+              <tbody>
+                ${state.habits.map(hb => `
+                  <tr style="border-top:1px solid var(--border);">
+                    <td style="padding:7px 4px;font-weight:600;">${esc(hb.title)}</td>
+                    ${days.map(dk => {
+                      const on = hb.logs && hb.logs[dk];
+                      return `<td style="text-align:center;padding:5px;"><button data-habit-dot="${hb.id}" data-hdate="${dk}" style="width:18px;height:18px;border-radius:5px;border:1.5px solid ${on?'var(--navy)':'var(--border)'};background:${on?'var(--navy)':'transparent'};cursor:pointer;"></button></td>`;
+                    }).join('')}
+                  </tr>
+                `).join('')}
+              </tbody>
+            </table>
+          </div>
+          <div class="card-gold">
+            <h3 style="margin:0 0 8px 0;font-size:15px;">ملاحظات الأسبوع</h3>
+            <textarea class="input" id="weeklyNoteInput" rows="7" placeholder="اكتب ملاحظاتك وخلاصة الأسبوع هنا..." style="background:transparent;border-color:var(--border-gold);line-height:1.9;">${esc(state.weeklyNotes[ws] || '')}</textarea>
+          </div>
+        </div>
+      `;
+    }
+
+    /* ---------------- 5. MONTHLY VIEW (الشهر) ---------------- */
+    function renderMonthly() {
+      const y = ui.yearCursor, m = ui.monthCursor;
+      const first = new Date(y, m, 1);
+      const startDow = first.getDay();
+      const totalDays = new Date(y, m + 1, 0).getDate();
+      const today = toKey(new Date());
+
+      return `
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">${GREG_MONTHS[m]} ${y} <span class="page-subtitle-en">Monthly</span></h1>
+          </div>
+          <div style="display:flex;gap:6px;" class="no-print">
+            <button class="btn" id="btnPrevMonth">›</button>
+            <button class="btn" id="btnNextMonth">‹</button>
+          </div>
+        </div>
+        <div class="card" style="overflow-x:auto;">
+          <div style="display:grid;grid-template-columns:repeat(7,1fr);gap:6px;text-align:center;font-size:12px;font-weight:700;color:var(--text-muted);margin-bottom:8px;">
+            ${DAY_NAMES.map(n => `<div>${n}</div>`).join('')}
+          </div>
+          <div style="display:grid;grid-template-columns:repeat(7,1fr);gap:6px;">
+            ${Array(startDow).fill('<div></div>').join('')}
+            ${Array.from({ length: totalDays }, (_, i) => {
+              const dk = toKey(new Date(y, m, i + 1));
+              const h = getHijriParts(dk);
+              const tCount = state.tasks.filter(t => t.dueDate === dk).length;
+              return `
+                <button data-goto-day="${dk}" style="min-height:76px;border-radius:12px;border:1.5px solid ${dk===today?'var(--navy)':'var(--border)'};background:${dk===today?'var(--navy-soft)':'var(--surface-soft)'};padding:6px;text-align:right;cursor:pointer;display:flex;flex-direction:column;justify-content:space-between;color:var(--text);font-family:inherit;">
+                  <div style="display:flex;justify-content:space-between;width:100%;">
+                    <span class="tabular" style="font-weight:700;font-size:14px;">${i + 1}</span>
+                    <span class="tabular" style="font-size:10px;color:var(--text-muted);">${h.day}</span>
+                  </div>
+                  ${tCount ? `<span style="font-size:10px;background:var(--navy);color:#fff;padding:1px 6px;border-radius:99px;align-self:flex-start;">${tCount} مهام</span>` : ''}
+                </button>
+              `;
+            }).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    /* ---------------- 6. YEAR AT A GLANCE (السنة) ---------------- */
+    function renderYearly() {
+      const y = ui.yearCursor;
+      const today = toKey(new Date());
+      const hStart = getHijriParts(`${y}-01-01`).year;
+      const hEnd = getHijriParts(`${y}-12-31`).year;
+
+      return `
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">السنة في نظرة <span class="page-subtitle-en">Year at a Glance</span></h1>
+            <p class="page-date-sub">${y}، توافق رجب ${hStart} – رجب ${hEnd} هـ</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;" class="no-print">
+            <div style="display:flex;border:1px solid var(--border);border-radius:10px;background:var(--surface);">
+              <button class="btn" id="btnPrevYear" style="border:none;">›</button>
+              <span style="padding:8px 14px;font-weight:700;" class="tabular">${y}</span>
+              <button class="btn" id="btnNextYear" style="border:none;">‹</button>
+            </div>
+            <div style="display:flex;gap:10px;font-size:11.5px;color:var(--text-muted);">
+              <span>■ <span style="color:#d2b25c;">رمضان</span></span>
+              <span>■ <span style="color:#c9a24b;">العيد</span></span>
+              <span>■ <span style="color:var(--navy);">اليوم</span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="year-grid">
+          ${Array.from({ length: 12 }, (_, m) => {
+            const first = new Date(y, m, 1);
+            const total = new Date(y, m + 1, 0).getDate();
+            const pad = first.getDay();
+            const h1 = getHijriParts(toKey(first));
+            const h2 = getHijriParts(toKey(new Date(y, m, total)));
+            return `
+              <div class="mini-month">
+                <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px;">
+                  <span style="font-weight:700;font-size:14px;">${GREG_MONTHS[m]}</span>
+                  <span style="font-size:10.5px;color:var(--text-muted);">${h1.monthName}${h2.monthName !== h1.monthName ? ' – ' + h2.monthName : ''}</span>
+                </div>
+                <div class="mini-month-grid" style="font-size:9px;color:var(--text-muted);margin-bottom:4px;">
+                  ${DAY_SHORT.map(s => `<div>${s}</div>`).join('')}
+                </div>
+                <div class="mini-month-grid">
+                  ${Array(pad).fill('<div></div>').join('')}
+                  ${Array.from({ length: total }, (_, d) => {
+                    const dk = toKey(new Date(y, m, d + 1));
+                    const hp = getHijriParts(dk);
+                    const isRam = hp.month === 9;
+                    const isEid = (hp.month === 10 && hp.day <= 3) || (hp.month === 12 && hp.day >= 10 && hp.day <= 13);
+                    const cls = dk === today ? 'is-today' : isEid ? 'is-eid' : isRam ? 'is-ramadan' : '';
+                    return `<div class="mm-cell ${cls}" data-goto-day="${dk}"><span class="mm-greg tabular">${d + 1}</span><span class="mm-hijri tabular">${hp.day}</span></div>`;
+                  }).join('')}
+                </div>
+              </div>
+            `;
+          }).join('')}
+        </div>
+      `;
+    }
+
+    /* ---------------- 7. WORK & POMODORO STUDIO (الشغل) ---------------- */
+    function renderWork() {
+      const today = toKey(new Date());
+      const goalMin = Number(state.settings.workDailyGoalMin || 120);
+      const todayMin = state.workSessions.filter(s => s.date === today).reduce((a, b) => a + Number(b.durationMin || 0), 0);
+      const monthPrefix = ui.workMonth;
+      const monthSessions = state.workSessions.filter(s => (s.date || '').startsWith(monthPrefix));
+      const monthMin = monthSessions.reduce((a, b) => a + Number(b.durationMin || 0), 0);
+      const activeDays = new Set(monthSessions.map(s => s.date)).size;
+      const allMin = state.workSessions.reduce((a, b) => a + Number(b.durationMin || 0), 0);
+
+      const readiness = getReadinessScore();
+      const mm = String(Math.floor(timer.remainingSec / 60)).padStart(2, '0');
+      const ss = String(timer.remainingSec % 60).padStart(2, '0');
+
+      const [wy, wm] = monthPrefix.split('-').map(Number);
+      const daysInM = new Date(wy, wm, 0).getDate();
+      const dayTotals = Array.from({ length: daysInM }, (_, i) => {
+        const dk = `${wy}-${String(wm).padStart(2,'0')}-${String(i+1).padStart(2,'0')}`;
+        return { day: i + 1, min: monthSessions.filter(s => s.date === dk).reduce((a,b) => a + Number(b.durationMin||0), 0) };
+      });
+      const maxMin = Math.max(goalMin + 30, ...dayTotals.map(x => x.min), 120);
+      const avgMin = activeDays ? Math.round(monthMin / activeDays) : 0;
+
+      // Split by Work Domain
+      const byDomain = state.workDomains.map(dom => ({
+        dom,
+        min: monthSessions.filter(s => s.domain === dom).reduce((a, b) => a + Number(b.durationMin || 0), 0),
+      })).sort((a, b) => b.min - a.min);
+      const maxDom = Math.max(60, ...byDomain.map(x => x.min));
+
+      return `
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">الشغل والتركيز <span class="page-subtitle-en">Work & Pomodoro Studio</span></h1>
+            <p class="page-date-sub">جلسة قصيرة تكفي للبداية</p>
+          </div>
+        </div>
+
+        <div class="work-top-grid">
+          <!-- Timer + Cute Desk Cat Mascot -->
+          <div class="card-gold" style="display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:12px;">
+            <div style="font-size:12px;color:var(--text-muted);font-weight:600;">${timer.mode === 'focus' ? 'جلسة تركيز للشغل' : 'استراحة قصيرة'}</div>
+            <div id="timerDigits" class="tabular" style="font-size:50px;font-weight:700;line-height:1;color:var(--navy-dark);">${mm}:${ss}</div>
+            <div style="display:flex;gap:8px;">
+              ${[0,1,2,3].map(i => `<span style="width:9px;height:9px;border-radius:50%;border:1.5px solid var(--navy);background:${i < timer.completedInRound ? 'var(--navy)' : 'transparent'};"></span>`).join('')}
+            </div>
+
+            <!-- Flat SVG Desk Cat Mascot -->
+            <svg width="145" height="105" viewBox="0 0 160 115" class="${timer.running ? 'cat-running' : ''}">
+              <!-- Desk -->
+              <rect x="10" y="96" width="140" height="8" rx="4" fill="#2e3f66"/>
+              <!-- Cat Body -->
+              <path d="M55 96 Q55 58 80 58 Q105 58 105 96 Z" fill="#e69b5c" stroke="#2e3f66" stroke-width="2.5"/>
+              <!-- Belly -->
+              <ellipse cx="80" cy="84" rx="14" ry="12" fill="#f9ead2"/>
+              <!-- Head -->
+              <circle cx="80" cy="46" r="21" fill="#e69b5c" stroke="#2e3f66" stroke-width="2.5"/>
+              <!-- Ears -->
+              <polygon points="62,32 58,15 73,26" fill="#e69b5c" stroke="#2e3f66" stroke-width="2.5"/>
+              <polygon points="98,32 102,15 87,26" fill="#e69b5c" stroke="#2e3f66" stroke-width="2.5"/>
+              <!-- Eyes & Nose -->
+              <circle cx="72" cy="44" r="2.6" fill="#1f2b3d"/>
+              <circle cx="88" cy="44" r="2.6" fill="#1f2b3d"/>
+              <circle cx="80" cy="49" r="2.2" fill="#c0564a"/>
+              <!-- Tiny Work Laptop & Coffee -->
+              <rect x="20" y="74" width="32" height="22" rx="3" fill="#b7c6d9" stroke="#2e3f66" stroke-width="2"/>
+              <rect x="116" y="78" width="16" height="18" rx="3" fill="#fff" stroke="#2e3f66" stroke-width="2"/>
+              <path d="M132 82 q6 0 6 4 t-6 4" fill="none" stroke="#2e3f66" stroke-width="2"/>
+            </svg>
+
+            <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;">
+              <button class="btn btn-primary" id="btnTimerToggle">${timer.running ? 'إيقاف مؤقت' : `ابدأ ${timer.mode==='focus'?'التركيز':'الاستراحة'}`}</button>
+              <button class="btn btn-sm" id="btnTimerReset">تصفير</button>
+              <button class="btn btn-sm" id="btnTimerSkip">تخطي</button>
+            </div>
+          </div>
+
+          <!-- Session Setup Card -->
+          <div class="card" style="display:flex;flex-direction:column;gap:14px;">
+            <div style="background:var(--surface-gold);border:1px solid var(--border-gold);padding:8px 12px;border-radius:10px;font-size:12.5px;font-weight:600;">
+              جاهزية اليوم <span class="tabular">${readiness}</span>، يناسبها ${readiness >= 75 ? '50/10' : '25/5'}
+            </div>
+
+            <div>
+              <div style="font-size:12px;color:var(--text-muted);margin-bottom:6px;font-weight:600;">المدة</div>
+              <div style="display:flex;gap:6px;flex-wrap:wrap;">
+                ${[[25,5],[50,10],[90,20],[15,3]].map(([f,b]) => `
+                  <button class="btn btn-sm ${timer.focusMin===f?'btn-primary':''}" data-preset="${f}-${b}">${f}/${b}</button>
+                `).join('')}
+              </div>
+            </div>
+
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
+              <div class="card-soft" style="padding:10px;display:flex;align-items:center;justify-content:space-between;">
+                <span style="font-size:12px;">تركيز، دقيقة</span>
+                <div style="display:flex;align-items:center;gap:6px;">
+                  <button class="btn btn-sm" data-step-focus="-5">−</button>
+                  <strong class="tabular">${timer.focusMin}</strong>
+                  <button class="btn btn-sm" data-step-focus="5">+</button>
+                </div>
+              </div>
+              <div class="card-soft" style="padding:10px;display:flex;align-items:center;justify-content:space-between;">
+                <span style="font-size:12px;">استراحة، دقيقة</span>
+                <div style="display:flex;align-items:center;gap:6px;">
+                  <button class="btn btn-sm" data-step-break="-1">−</button>
+                  <strong class="tabular">${timer.breakMin}</strong>
+                  <button class="btn btn-sm" data-step-break="1">+</button>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+                <span style="font-size:12px;color:var(--text-muted);font-weight:600;">المجال أو القسم</span>
+                <button class="btn btn-sm" id="btnAddDomain">+ مجال جديد</button>
+              </div>
+              <div style="display:flex;gap:6px;flex-wrap:wrap;">
+                ${state.workDomains.map(dom => `
+                  <button class="pill-btn ${ui.workDomain===dom?'pill-btn-navy':''}" data-pick-domain="${esc(dom)}">${esc(dom)}</button>
+                `).join('')}
+              </div>
+            </div>
+
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <select class="input" id="workLinkTaskSel" style="flex:1;">
+                <option value="">مرتبطة بهدف أو مهمة (بدون ربط)</option>
+                ${state.tasks.filter(t => !t.done).map(t => `<option value="${esc(t.title)}" ${ui.workLinkedTask===t.title?'selected':''}>${esc(t.title)}</option>`).join('')}
+              </select>
+              <button class="btn btn-sm" id="btnOpenWheelWork">اختيار المهمة بالعجلة</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- KPI Row -->
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-bottom:16px;">
+          <div class="card">
+            <div style="font-size:12px;color:var(--text-muted);">اليوم</div>
+            <div class="tabular" style="font-size:22px;font-weight:700;margin:4px 0;">${minsToDurationAr(todayMin)}</div>
+            <div class="progress-track"><div class="progress-fill" style="width:${Math.min(100, Math.round(todayMin/goalMin*100))}%;"></div></div>
+            <div style="font-size:11px;color:var(--text-muted);margin-top:4px;">من ${minsToDurationAr(goalMin)}</div>
+          </div>
+          <div class="card">
+            <div style="font-size:12px;color:var(--text-muted);">سجل ${GREG_MONTHS[wm-1]} ${wy}</div>
+            <div class="tabular" style="font-size:22px;font-weight:700;margin:4px 0;">${minsToDurationAr(monthMin)}</div>
+            <div style="font-size:11px;color:var(--text-muted);">${monthSessions.length} جلسة في ${activeDays} يومًا</div>
+          </div>
+          <div class="card">
+            <div style="font-size:12px;color:var(--text-muted);">إجمالي الشغل المسجل</div>
+            <div class="tabular" style="font-size:22px;font-weight:700;margin:4px 0;">${minsToDurationAr(allMin)}</div>
+            <div style="font-size:11px;color:var(--text-muted);">${state.workSessions.length} جلسة</div>
+          </div>
+        </div>
+
+        <!-- Gold-bordered Daily Bar Chart + Domain Split -->
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-bottom:16px;">
+          <div class="card-gold" style="background:var(--surface);">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+              <h3 style="margin:0;font-size:15px;">ساعات كل يوم</h3>
+              <span style="font-size:11px;color:var(--text-muted);">المتوسط ${minsToDurationAr(avgMin)} في يوم الشغل</span>
+            </div>
+            <svg viewBox="0 0 600 150" style="width:100%;height:auto;">
+              ${(() => {
+                const gy = 130 - (goalMin / maxMin) * 110;
+                return `<line x1="20" y1="${gy}" x2="590" y2="${gy}" stroke="#8d97a6" stroke-dasharray="4 4" stroke-width="1"/><text x="24" y="${gy-4}" font-size="10" fill="#687385">الهدف ${minsToDurationAr(goalMin)}</text>`;
+              })()}
+              ${dayTotals.map((dt, i) => {
+                const bw = 560 / daysInM - 4;
+                const x = 24 + i * (560 / daysInM);
+                const h = (dt.min / maxMin) * 110;
+                return `<rect x="${x}" y="${130-h}" width="${Math.max(4, bw)}" height="${h}" rx="3" fill="${dt.min>=goalMin?'var(--navy)':'#5b78ad'}"><title>يوم ${dt.day}: ${minsToDurationAr(dt.min)}</title></rect>${(i+1)%5===0 || i===0 ? `<text x="${x+bw/2}" y="144" font-size="9" text-anchor="middle" fill="#687385">${dt.day}</text>`:''}`;
+              }).join('')}
+            </svg>
+          </div>
+
+          <div class="card">
+            <h3 style="margin:0 0 12px 0;font-size:15px;">حسب المجال</h3>
+            <div style="display:flex;flex-direction:column;gap:12px;">
+              ${byDomain.map(x => `
+                <div>
+                  <div style="display:flex;justify-content:space-between;font-size:12.5px;font-weight:600;margin-bottom:4px;">
+                    <span>${esc(x.dom)}</span>
+                    <span class="tabular">${minsToDurationAr(x.min)}</span>
+                  </div>
+                  <div class="progress-track"><div class="progress-fill" style="width:${Math.round((x.min/maxDom)*100)}%;"></div></div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        </div>
+
+        <!-- Log Past Session + Sessions History -->
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;">
+          <form class="card-soft" id="pastWorkForm" style="display:flex;flex-direction:column;gap:10px;">
+            <h3 style="margin:0;font-size:15px;">تسجيل جلسة سابقة</h3>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+              <input type="number" class="input" id="pwMin" min="1" required placeholder="المدة بالدقائق" />
+              <input type="date" class="input" id="pwDate" value="${today}" />
+            </div>
+            <select class="input" id="pwDomain">
+              ${state.workDomains.map(dom => `<option value="${esc(dom)}">${esc(dom)}</option>`).join('')}
+            </select>
+            <input type="text" class="input" id="pwNote" placeholder="ما الذي أُنجز؟" />
+            <button type="submit" class="btn btn-primary">إضافة إلى السجل</button>
+          </form>
+
+          <div class="card" style="max-height:300px;overflow-y:auto;">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+              <h3 style="margin:0;font-size:15px;">الجلسات</h3>
+              <span style="font-size:12px;color:var(--text-muted);">${monthSessions.length}</span>
+            </div>
+            ${monthSessions.map(s => `
+              <div style="display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid var(--border);gap:8px;">
+                <div style="min-width:0;">
+                  <div style="font-size:13px;font-weight:700;">${esc(s.domain)} ${s.durationMin>=60?'<span style="font-size:10px;background:var(--surface-gold);padding:1px 6px;border-radius:99px;border:1px solid var(--border-gold);margin-right:4px;">تحقق الهدف</span>':''}</div>
+                  <div style="font-size:11.5px;color:var(--text-muted);">${s.date}${s.note?' • '+esc(s.note):''}</div>
+                </div>
+                <div style="display:flex;align-items:center;gap:6px;flex-shrink:0;">
+                  <strong class="tabular" style="font-size:12.5px;">${minsToDurationAr(s.durationMin)}</strong>
+                  <button class="btn btn-sm" data-del-session="${s.id}" style="padding:2px 6px;">×</button>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    /* ---------------- 8–18: REMAINING FULL FUNCTIONAL PAGES ---------------- */
+    function renderHabits() {
+      const today = toKey(new Date());
+      const days7 = Array.from({ length: 7 }, (_, i) => addDays(today, -6 + i));
+      return `
+        <div class="page-header">
+          <h1 class="page-title">العادات <span class="page-subtitle-en">Habits</span></h1>
+          <button class="btn btn-primary" id="btnAddHabit">+ عادة جديدة</button>
+        </div>
+        <div class="card" style="overflow-x:auto;">
+          <table style="width:100%;border-collapse:collapse;font-size:13px;min-width:540px;">
+            <thead>
+              <tr style="border-bottom:1px solid var(--border);color:var(--text-muted);">
+                <th style="text-align:right;padding:8px;">العادة</th>
+                ${days7.map(dk => `<th style="text-align:center;padding:8px;">${DAY_SHORT[fromKey(dk).getDay()]}<br/><small>${fromKey(dk).getDate()}</small></th>`).join('')}
+                <th style="text-align:center;padding:8px;">إزالة</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${state.habits.map(hb => `
+                <tr style="border-bottom:1px solid var(--border);">
+                  <td style="padding:10px 8px;font-weight:700;">${esc(hb.title)}</td>
+                  ${days7.map(dk => {
+                    const on = hb.logs && hb.logs[dk];
+                    return `<td style="text-align:center;padding:6px;"><button data-habit-dot="${hb.id}" data-hdate="${dk}" style="width:24px;height:24px;border-radius:7px;border:1.5px solid ${on?'var(--navy)':'var(--border)'};background:${on?'var(--navy)':'transparent'};cursor:pointer;"></button></td>`;
+                  }).join('')}
+                  <td style="text-align:center;"><button class="btn btn-sm" data-del-habit="${hb.id}">×</button></td>
+                </tr>
+              `).join('')}
+            </tbody>
+          </table>
+        </div>
+      `;
+    }
+
+    function renderRoutines() {
+      const today = toKey(new Date());
+      return `
+        <div class="page-header">
+          <h1 class="page-title">الروتين <span class="page-subtitle-en">Routines</span></h1>
+          <p class="page-date-sub">تُعرض تلقائياً داخل الجدول الزمني في صفحة «خطة اليوم».</p>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;">
+          ${state.routines.map(r => {
+            const doneCount = r.steps.filter(s => s.done && s.done[today]).length;
+            return `
+              <div class="card">
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+                  <h3 style="margin:0;font-size:16px;">${esc(r.title)}</h3>
+                  <span style="font-size:11.5px;color:var(--text-muted);" class="tabular">${doneCount} من ${r.steps.length}</span>
+                </div>
+                <div class="progress-track" style="margin-bottom:10px;"><div class="progress-fill" style="width:${r.steps.length?Math.round(doneCount/r.steps.length*100):0}%;"></div></div>
+                ${r.steps.map(s => {
+                  const on = s.done && s.done[today];
+                  return `
+                    <div style="display:flex;align-items:center;gap:8px;padding:7px 0;border-bottom:1px solid var(--border);">
+                      <button class="chk-round ${on?'checked':''}" data-rstep="${r.id}" data-sid="${s.id}">${on?'✓':''}</button>
+                      <span style="font-size:13px;${on?'text-decoration:line-through;opacity:0.6;':''}">${esc(s.text)}</span>
+                    </div>
+                  `;
+                }).join('')}
+              </div>
+            `;
+          }).join('')}
+        </div>
+      `;
+    }
+
+    function renderProjects() {
+      return `
+        <div class="page-header">
+          <h1 class="page-title">المشاريع <span class="page-subtitle-en">Projects</span></h1>
+          <button class="btn btn-primary" id="btnAddProject">+ مشروع جديد</button>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;">
+          ${state.projects.map(p => {
+            const linked = state.tasks.filter(t => t.projectId === p.id);
+            const done = linked.filter(t => t.done).length;
+            const pct = linked.length ? Math.round((done / linked.length) * 100) : 0;
+            return `
+              <div class="card">
+                <div style="display:flex;justify-content:space-between;align-items:center;">
+                  <h3 style="margin:0;font-size:16px;">${esc(p.title)}</h3>
+                  <span style="font-size:11px;background:var(--surface-gold);padding:2px 8px;border-radius:99px;border:1px solid var(--border-gold);">${esc(p.status)}</span>
+                </div>
+                <div style="font-size:11.5px;color:var(--text-muted);margin:6px 0 10px 0;">الموعد: ${p.deadline || 'غير محدد'} • ${done}/${linked.length} مهام</div>
+                <div class="progress-track"><div class="progress-fill" style="width:${pct}%;"></div></div>
+              </div>
+            `;
+          }).join('')}
+        </div>
+      `;
+    }
+
+    function renderIdeas() {
+      const unsorted = state.ideas.filter(i => !i.sorted);
+      return `
+        <div class="page-header">
+          <h1 class="page-title">الأفكار <span class="page-subtitle-en">Inbox</span></h1>
+          <span style="font-size:13px;color:var(--text-muted);">${unsorted.length} فكرة للفرز</span>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:10px;">
+          ${unsorted.length === 0 ? `<div class="card" style="text-align:center;color:var(--text-muted);">صندوق الأفكار فارغ ومرتب ✨</div>` : unsorted.map(i => `
+            <div class="card" style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;">
+              <div>
+                <div style="font-weight:600;font-size:14px;">💡 ${esc(i.text)}</div>
+                <div style="font-size:11px;color:var(--text-muted);margin-top:2px;">${i.date}</div>
+              </div>
+              <div style="display:flex;gap:6px;flex-wrap:wrap;">
+                <button class="btn btn-sm btn-primary" data-idea-to-today="${i.id}">→ مهمة اليوم</button>
+                <button class="btn btn-sm" data-idea-del="${i.id}">حذف</button>
+              </div>
+            </div>
+          `).join('')}
+        </div>
+      `;
+    }
+
+    function renderYourYear() {
+      const yy = state.yourYear;
+      return `
+        <div class="page-header">
+          <h1 class="page-title">سنتك <span class="page-subtitle-en">Your Year</span></h1>
+        </div>
+        <div style="display:grid;gap:14px;max-width:780px;">
+          <div class="card-gold"><label style="font-weight:700;font-size:13px;">كلمة السنة</label><input class="input" id="yyWord" value="${esc(yy.focusWord)}" style="margin-top:6px;background:var(--surface);" /></div>
+          <div class="card"><label style="font-weight:700;font-size:13px;">أكثر ما تفخر به هذا العام</label><textarea class="input" id="yyProud" rows="3" style="margin-top:6px;">${esc(yy.proud)}</textarea></div>
+          <div class="card"><label style="font-weight:700;font-size:13px;">أهم درس تعلّمته</label><textarea class="input" id="yyLesson" rows="3" style="margin-top:6px;">${esc(yy.lesson)}</textarea></div>
+        </div>
+      `;
+    }
+
+    function renderGoals() {
+      return `
+        <div class="page-header">
+          <h1 class="page-title">الأهداف <span class="page-subtitle-en">Goals</span></h1>
+          <button class="btn btn-primary" id="btnAddGoal">+ هدف جديد</button>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;">
+          ${state.goals.map(g => `
+            <div class="card">
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+                <strong style="font-size:14.5px;">${esc(g.title)}</strong>
+                <span style="font-size:11px;background:var(--navy-soft);color:var(--navy);padding:2px 8px;border-radius:99px;">${esc(g.category)}</span>
+              </div>
+              <div class="progress-track" style="margin-bottom:8px;"><div class="progress-fill" style="width:${g.progress}%;"></div></div>
+              <div style="display:flex;justify-content:space-between;align-items:center;font-size:12px;">
+                <span class="tabular">${g.progress}%</span>
+                <input type="range" min="0" max="100" value="${g.progress}" data-goal-range="${g.id}" />
+              </div>
+            </div>
+          `).join('')}
+        </div>
+      `;
+    }
+
+    function renderFinance() {
+      const f = state.finance;
+      const spent = f.ledger.filter(x => x.type === 'expense').reduce((a,b)=>a+Number(b.amount||0), 0);
+      const saved = f.ledger.filter(x => x.type === 'savings').reduce((a,b)=>a+Number(b.amount||0), 0);
+      const safeDaily = Math.max(0, Math.round((f.income * ((f.split.needs + f.split.wants)/100) - spent) / 30));
+      return `
+        <div class="page-header">
+          <h1 class="page-title">المال <span class="page-subtitle-en">Finance</span></h1>
+          <button class="btn btn-primary" id="btnAddFinance">+ تسجيل حركة</button>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:12px;margin-bottom:16px;">
+          <div class="card"><div style="font-size:12px;color:var(--text-muted);">الدخل الشهري</div><div class="tabular" style="font-size:21px;font-weight:700;">${f.income} ${f.currency}</div></div>
+          <div class="card"><div style="font-size:12px;color:var(--text-muted);">المصروفات</div><div class="tabular" style="font-size:21px;font-weight:700;color:var(--danger);">${spent} ${f.currency}</div></div>
+          <div class="card"><div style="font-size:12px;color:var(--text-muted);">الادخار</div><div class="tabular" style="font-size:21px;font-weight:700;color:var(--success);">${saved} ${f.currency}</div></div>
+          <div class="card-gold"><div style="font-size:12px;color:var(--text-muted);">المتاح يومياً بأمان</div><div class="tabular" style="font-size:21px;font-weight:700;">${safeDaily} ${f.currency}</div></div>
+        </div>
+        <div class="card">
+          <h3 style="margin:0 0 10px 0;font-size:15px;">أهداف الادخار</h3>
+          ${f.savingsGoals.map(sg => `
+            <div style="margin-bottom:12px;">
+              <div style="display:flex;justify-content:space-between;font-size:13px;font-weight:600;margin-bottom:4px;">
+                <span>${esc(sg.title)}</span>
+                <span class="tabular">${sg.saved} / ${sg.target} ${f.currency}</span>
+              </div>
+              <div class="progress-track"><div class="progress-fill" style="width:${Math.min(100, Math.round(sg.saved/sg.target*100))}%;background:var(--gold);"></div></div>
+            </div>
+          `).join('')}
+        </div>
+      `;
+    }
+
+    function renderTravel() {
+      const trip = state.travel.trips[0];
+      return `
+        <div class="page-header"><h1 class="page-title">السفر <span class="page-subtitle-en">Travel</span></h1></div>
+        ${trip ? `
+          <div class="card">
+            <h3 style="margin:0 0 4px 0;">${esc(trip.title)}</h3>
+            <p style="font-size:12.5px;color:var(--text-muted);margin:0 0 12px 0;">الموعد: ${trip.date} • الميزانية: ${trip.budget} ر.س</p>
+            <h4 style="margin:0 0 8px 0;font-size:13.5px;">قائمة التجهيز</h4>
+            ${trip.packing.map((p,i) => `
+              <div style="display:flex;align-items:center;gap:8px;padding:6px 0;border-bottom:1px solid var(--border);">
+                <button class="chk-round ${p.done?'checked':''}" data-pack-toggle="${i}">${p.done?'✓':''}</button>
+                <span style="${p.done?'text-decoration:line-through;opacity:0.6;':''}">${esc(p.text)}</span>
+              </div>
+            `).join('')}
+          </div>
+        ` : ''}
+      `;
+    }
+
+    function renderHouse() {
+      return `
+        <div class="page-header"><h1 class="page-title">المنزل <span class="page-subtitle-en">Home</span></h1></div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;">
+          <div class="card">
+            <h3 style="margin:0 0 10px 0;font-size:15px;">قائمة المشتريات</h3>
+            ${state.house.shopping.map((it,i) => `
+              <div style="display:flex;align-items:center;gap:8px;padding:7px 0;border-bottom:1px solid var(--border);">
+                <button class="chk-round ${it.done?'checked':''}" data-shop-toggle="${i}">${it.done?'✓':''}</button>
+                <span style="${it.done?'text-decoration:line-through;opacity:0.6;':''}">${esc(it.text)}</span>
+              </div>
+            `).join('')}
+          </div>
+          <div class="card-soft">
+            <h3 style="margin:0 0 10px 0;font-size:15px;">مهام الصيانة الدورية</h3>
+            ${state.house.chores.map((it,i) => `
+              <div style="display:flex;align-items:center;gap:8px;padding:7px 0;border-bottom:1px solid var(--border);">
+                <button class="chk-sq ${it.done?'checked':''}" data-chore-toggle="${i}">${it.done?'✓':''}</button>
+                <span>${esc(it.text)}</span>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    function renderSleep() {
+      const today = toKey(new Date());
+      const sl = state.sleepLogs[today] || { bed: '23:30', wake: '06:30', quality: 4 };
+      return `
+        <div class="page-header"><h1 class="page-title">النوم <span class="page-subtitle-en">Sleep</span></h1></div>
+        <div class="card" style="max-width:480px;display:flex;flex-direction:column;gap:12px;">
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
+            <label style="font-size:12px;">وقت النوم<input type="time" class="input" id="slBed" value="${sl.bed}" style="margin-top:4px;" /></label>
+            <label style="font-size:12px;">وقت الاستيقاظ<input type="time" class="input" id="slWake" value="${sl.wake}" style="margin-top:4px;" /></label>
+          </div>
+          <label style="font-size:12px;">جودة النوم (${sl.quality} من 5)<input type="range" min="1" max="5" value="${sl.quality}" id="slQual" style="width:100%;margin-top:4px;" /></label>
+          <button class="btn btn-primary" id="btnSaveSleep">حفظ سجل اليوم</button>
+          <div style="font-size:12px;color:var(--text-muted);">ينعكس هذا السجل تلقائياً على «جاهزية اليوم» في صفحة الشغل.</div>
+        </div>
+      `;
+    }
+
+    function renderHealth() {
+      const today = toKey(new Date());
+      const hl = state.healthLogs[today] || { water: 0, walkMin: 0, mood: 'هادئ' };
+      return `
+        <div class="page-header"><h1 class="page-title">الصحة <span class="page-subtitle-en">Health</span></h1></div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;">
+          <div class="card">
+            <h3 style="margin:0 0 10px 0;font-size:15px;">💧 شرب الماء (${hl.water} / 8)</h3>
+            <div style="display:flex;gap:6px;flex-wrap:wrap;">
+              ${Array.from({ length: 8 }, (_, i) => `<button class="btn btn-sm ${i < hl.water ? 'btn-primary' : ''}" data-water-cup="${i+1}">${i+1}</button>`).join('')}
+            </div>
+          </div>
+          <div class="card">
+            <h3 style="margin:0 0 10px 0;font-size:15px;">🚶‍♀️ المشي اليومي</h3>
+            <div style="display:flex;align-items:center;gap:10px;">
+              <button class="btn btn-sm" id="btnWalkMinus">−</button>
+              <strong class="tabular" style="font-size:18px;">${hl.walkMin} دقيقة</strong>
+              <button class="btn btn-sm btn-primary" id="btnWalkPlus">+10</button>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    /* =====================================================================
+       MODALS: NEW BLOCK, QUICK ADD, WHEEL, BANNER, LETTER, SETTINGS
+       ===================================================================== */
+    function openBlockModal() {
+      openModal(`
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
+          <h3 style="margin:0;font-size:18px;font-weight:700;">كتلة جديدة</h3>
+          <button class="btn btn-sm" onclick="closeModal()">×</button>
+        </div>
+        <form id="blockForm" style="display:flex;flex-direction:column;gap:12px;">
+          <label style="font-size:12px;font-weight:600;">العنوان<input type="text" class="input" id="blkTitle" required placeholder="مثل: كتابة التقرير" style="margin-top:4px;" /></label>
+          <div>
+            <div style="font-size:12px;font-weight:600;margin-bottom:6px;">النوع</div>
+            <div style="display:flex;gap:6px;flex-wrap:wrap;" id="blkTypePills">
+              ${Object.entries(BLOCK_TYPES).map(([k, v], i) => `
+                <button type="button" data-btype="${k}" style="padding:5px 12px;border-radius:99px;border:2px solid ${i===0?'var(--navy)':v.bd};background:${v.bg};color:${v.tx};font-family:inherit;font-size:12px;font-weight:700;cursor:pointer;">${v.label}</button>
+              `).join('')}
+            </div>
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+            <label style="font-size:12px;">من<input type="time" class="input" id="blkStart" value="14:00" style="margin-top:4px;" /></label>
+            <label style="font-size:12px;">إلى<input type="time" class="input" id="blkEnd" value="15:00" style="margin-top:4px;" /></label>
+          </div>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;">
+            ${[[30,'نصف ساعة'],[60,'ساعة'],[90,'ساعة ونصف'],[120,'ساعتان']].map(([m,l]) => `<button type="button" class="pill-btn" data-dur="${m}">${l}</button>`).join('')}
+          </div>
+          <div>
+            <div style="font-size:11.5px;color:var(--text-muted);margin-bottom:6px;">يتكرر أسبوعيًا، والترك دون اختيار يعني مرة واحدة</div>
+            <div style="display:flex;gap:5px;flex-wrap:wrap;">
+              ${DAY_SHORT.map((s,i) => `<button type="button" class="pill-btn" data-rep-day="${i}">${s}</button>`).join('')}
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary" style="margin-top:4px;">إضافة إلى الجدول</button>
+        </form>
+      `);
+      let selType = 'work';
+      const repDays = new Set();
+      document.querySelectorAll('[data-btype]').forEach(b => {
+        b.onclick = () => {
+          selType = b.dataset.btype;
+          document.querySelectorAll('[data-btype]').forEach(x => x.style.borderWidth = x === b ? '2px' : '1px');
+          document.querySelectorAll('[data-btype]').forEach(x => x.style.borderColor = x === b ? 'var(--navy)' : BLOCK_TYPES[x.dataset.btype].bd);
+        };
+      });
+      document.querySelectorAll('[data-dur]').forEach(b => {
+        b.onclick = () => {
+          const sm = parseTime(document.getElementById('blkStart').value);
+          const em = sm + Number(b.dataset.dur);
+          document.getElementById('blkEnd').value = `${String(Math.floor(em/60)%24).padStart(2,'0')}:${String(em%60).padStart(2,'0')}`;
+        };
+      });
+      document.querySelectorAll('[data-rep-day]').forEach(b => {
+        b.onclick = () => {
+          const d = Number(b.dataset.repDay);
+          if (repDays.has(d)) { repDays.delete(d); b.classList.remove('pill-btn-navy'); }
+          else { repDays.add(d); b.classList.add('pill-btn-navy'); }
+        };
+      });
+      document.getElementById('blockForm').onsubmit = (e) => {
+        e.preventDefault();
+        state.blocks.push({
+          id: uid(),
+          title: document.getElementById('blkTitle').value.trim(),
+          type: selType,
+          start: document.getElementById('blkStart').value,
+          end: document.getElementById('blkEnd').value,
+          date: ui.date,
+          repeatDays: Array.from(repDays),
+          isDemo: false,
+        });
+        saveState(true);
+        closeModal();
+        render();
+        showToast('تمت إضافة الكتلة إلى الجدول');
+      };
+    }
+
+    function openWheelModal() {
+      const pool = state.tasks.filter(t => !t.done);
+      if (pool.length === 0) { showToast('لا توجد مهام غير منجزة حالياً'); return; }
+      openModal(`
+        <h3 style="margin:0 0 12px 0;text-align:center;">عجلة المهام ◉</h3>
+        <div id="wheelResult" style="text-align:center;font-size:18px;font-weight:700;padding:24px 12px;border-radius:14px;background:var(--surface-gold);border:1px solid var(--border-gold);margin-bottom:14px;">اضغط «تدوير» لاختيار مهمة لك</div>
+        <div style="display:flex;justify-content:center;gap:8px;">
+          <button class="btn btn-primary" id="btnSpinWheel">تدوير العجلة</button>
+          <button class="btn" onclick="closeModal()">إغلاق</button>
+        </div>
+      `);
+      document.getElementById('btnSpinWheel').onclick = () => {
+        const res = document.getElementById('wheelResult');
+        let ticks = 0;
+        const iv = setInterval(() => {
+          const pick = pool[Math.floor(Math.random() * pool.length)];
+          res.textContent = pick.title;
+          ticks++;
+          if (ticks > 14) {
+            clearInterval(iv);
+            ui.workLinkedTask = pick.title;
+            showToast(`تم اختيار: ${pick.title}`);
+          }
+        }, 70);
+      };
+    }
+
+    function openSettingsModal() {
+      openModal(`
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
+          <h3 style="margin:0;font-size:17px;">الإعدادات والنسخ الاحتياطي</h3>
+          <button class="btn btn-sm" onclick="closeModal()">×</button>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:12px;">
+          <label style="font-size:12.5px;">تعديل التاريخ الهجري (أيام)
+            <select class="input" id="setHijriOff" style="margin-top:4px;">
+              ${[-2,-1,0,1,2].map(v => `<option value="${v}" ${Number(state.settings.hijriOffset)===v?'selected':''}>${v>0?'+'+v:v}</option>`).join('')}
+            </select>
+          </label>
+          <label style="font-size:12.5px;">مدينة مواعيد الصلاة
+            <select class="input" id="setCity" style="margin-top:4px;">
+              ${CITIES.map(c => `<option value="${c.id}" ${state.settings.cityId===c.id?'selected':''}>${c.name}</option>`).join('')}
+            </select>
+          </label>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;padding-top:8px;border-top:1px solid var(--border);">
+            <button class="btn btn-primary" id="btnExportJson">تصدير JSON</button>
+            <button class="btn" id="btnImportJson">استيراد JSON</button>
+            <button class="btn btn-danger" id="btnResetAll">إعادة ضبط الكل</button>
+          </div>
+        </div>
+      `);
+      document.getElementById('setHijriOff').onchange = e => { state.settings.hijriOffset = Number(e.target.value); saveState(true); render(); };
+      document.getElementById('setCity').onchange = e => { state.settings.cityId = e.target.value; saveState(true); render(); };
+      document.getElementById('btnExportJson').onclick = () => {
+        const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = `hadou-planner-${toKey(new Date())}.json`;
+        a.click();
+      };
+      document.getElementById('btnImportJson').onclick = () => document.getElementById('importJsonInput').click();
+      document.getElementById('btnResetAll').onclick = () => {
+        state = defaultState();
+        saveState(true);
+        closeModal();
+        render();
+        showToast('تمت إعادة الضبط الافتراضي');
+      };
+    }
+
+    /* =====================================================================
+       EVENT BINDING PER PAGE
+       ===================================================================== */
+    function bindPageEvents() {
+      document.querySelectorAll('[data-jump]').forEach(el => {
+        el.onclick = () => { ui.page = el.dataset.jump; render(); };
+      });
+      document.querySelectorAll('[data-goto-day]').forEach(el => {
+        el.onclick = () => { ui.date = el.dataset.gotoDay; ui.page = 'daily'; render(); };
+      });
+      document.querySelectorAll('[data-task-toggle]').forEach(b => {
+        b.onclick = () => {
+          const t = state.tasks.find(x => x.id === b.dataset.taskToggle);
+          if (t) { t.done = !t.done; saveState(true); render(); }
+        };
+      });
+      document.querySelectorAll('[data-habit-dot]').forEach(b => {
+        b.onclick = () => {
+          const hb = state.habits.find(x => x.id === b.dataset.habitDot);
+          if (!hb) return;
+          if (!hb.logs) hb.logs = {};
+          const dk = b.dataset.hdate;
+          hb.logs[dk] = !hb.logs[dk];
+          saveState(true);
+          render();
+        };
+      });
+
+      if (ui.page === 'home') {
+        document.getElementById('btnNextVerse').onclick = () => { state.settings.verseIndex = (state.settings.verseIndex + 1) % VERSES.length; saveState(true); render(); };
+        document.getElementById('btnChangeBanner').onclick = () => {
+          openModal(`
+            <h3 style="margin:0 0 12px 0;">تغيير البانر</h3>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px;">
+              ${BANNERS.map(bn => `<button class="btn" data-pick-banner="${bn.id}">${bn.name}</button>`).join('')}
+            </div>
+            <button class="btn btn-primary" id="btnUploadBanner" style="width:100%;">رفع صورة من جهازك</button>
+          `);
+          document.querySelectorAll('[data-pick-banner]').forEach(b => {
+            b.onclick = () => { state.settings.bannerId = b.dataset.pickBanner; state.settings.customBannerDataUrl = ''; saveState(true); closeModal(); render(); };
+          });
+          document.getElementById('btnUploadBanner').onclick = () => document.getElementById('bannerUploadInput').click();
+        };
+        document.getElementById('btnOpenLetter').onclick = () => {
+          openModal(`
+            <h3 style="margin:0 0 10px 0;">رسالة إلى أول يوم من ${state.futureLetter.year}</h3>
+            <textarea class="input" id="letterBody" rows="6">${esc(state.futureLetter.text)}</textarea>
+            <div style="display:flex;justify-content:flex-end;gap:8px;margin-top:10px;">
+              <button class="btn" onclick="closeModal()">إغلاق</button>
+              <button class="btn btn-primary" id="btnSaveLetter">حفظ الرسالة</button>
+            </div>
+          `);
+          document.getElementById('btnSaveLetter').onclick = () => {
+            state.futureLetter.text = document.getElementById('letterBody').value;
+            saveState(true); closeModal(); showToast('تم حفظ الرسالة');
+          };
+        };
+        const cd = document.getElementById('btnClearDemo');
+        if (cd) cd.onclick = () => {
+          state.tasks = state.tasks.filter(x => !x.isDemo);
+          state.blocks = state.blocks.filter(x => !x.isDemo);
+          state.workSessions = state.workSessions.filter(x => !x.isDemo);
+          state.ideas = state.ideas.filter(x => !x.isDemo);
+          state.habits = state.habits.filter(x => !x.isDemo);
+          saveState(true); render(); showToast('تم مسح الأمثلة بنجاح');
+        };
+        document.querySelectorAll('[data-home-prayer]').forEach(b => {
+          b.onclick = () => {
+            const today = toKey(new Date());
+            if (!state.prayerLogs[today]) state.prayerLogs[today] = {};
+            const k = b.dataset.homePrayer;
+            state.prayerLogs[today][k] = !state.prayerLogs[today][k];
+            saveState(true); render();
+          };
+        });
+      }
+
+      if (ui.page === 'index') {
+        const s = document.getElementById('indexSearch');
+        if (s) s.oninput = () => { ui.searchQuery = s.value; const p = s.selectionStart; render(); const r = document.getElementById('indexSearch'); r.focus(); r.setSelectionRange(p, p); };
+      }
+
+      if (ui.page === 'daily') {
+        document.getElementById('btnPrevDay').onclick = () => { ui.date = addDays(ui.date, -1); render(); };
+        document.getElementById('btnNextDay').onclick = () => { ui.date = addDays(ui.date, 1); render(); };
+        document.getElementById('btnGoToday').onclick = () => { ui.date = toKey(new Date()); render(); };
+        document.getElementById('dailyDatePicker').onchange = e => { if (e.target.value) { ui.date = e.target.value; render(); } };
+        document.getElementById('btnNewBlock').onclick = openBlockModal;
+        document.getElementById('btnOpenWheel').onclick = openWheelModal;
+
+        if (!state.priorities[ui.date]) state.priorities[ui.date] = [{id:uid(),text:'',done:false},{id:uid(),text:'',done:false},{id:uid(),text:'',done:false}];
+        document.querySelectorAll('[data-prio-idx]').forEach(inp => {
+          inp.oninput = () => { state.priorities[ui.date][Number(inp.dataset.prioIdx)].text = inp.value; saveState(true); };
+        });
+        document.querySelectorAll('[data-prio-toggle]').forEach(b => {
+          b.onclick = () => { const p = state.priorities[ui.date][Number(b.dataset.prioToggle)]; p.done = !p.done; saveState(true); render(); };
+        });
+        document.getElementById('btnInlineAddTask').onclick = () => {
+          const val = document.getElementById('inlineTaskInput').value.trim();
+          if (!val) return;
+          state.tasks.push({ id: uid(), title: val, dueDate: ui.date, done: false, projectId: null, isDemo: false });
+          saveState(true); render();
+        };
+        document.querySelectorAll('[data-task-del]').forEach(b => {
+          b.onclick = () => { state.tasks = state.tasks.filter(x => x.id !== b.dataset.taskDel); saveState(true); render(); };
+        });
+        document.querySelectorAll('[data-task-tomorrow]').forEach(b => {
+          b.onclick = () => { const t = state.tasks.find(x => x.id === b.dataset.taskTomorrow); if (t) { t.dueDate = addDays(ui.date, 1); saveState(true); render(); showToast('تم تأجيل المهمة للغد'); } };
+        });
+        document.querySelectorAll('[data-pull-today]').forEach(b => {
+          b.onclick = () => { const t = state.tasks.find(x => x.id === b.dataset.pullToday); if (t) { t.dueDate = ui.date; saveState(true); render(); showToast('تم سحب المهمة لليوم'); } };
+        });
+
+        // Drag & Drop Timeline Blocks
+        document.querySelectorAll('[data-block-id]').forEach(el => {
+          el.ondragstart = e => e.dataTransfer.setData('text/plain', el.dataset.blockId);
+        });
+        document.querySelectorAll('.tl-slot').forEach(slot => {
+          slot.ondragover = e => { e.preventDefault(); slot.classList.add('drag-over'); };
+          slot.ondragleave = () => slot.classList.remove('drag-over');
+          slot.ondrop = e => {
+            e.preventDefault();
+            slot.classList.remove('drag-over');
+            const id = e.dataTransfer.getData('text/plain');
+            const blk = state.blocks.find(x => x.id === id);
+            if (!blk) return;
+            const dur = Math.max(30, parseTime(blk.end) - parseTime(blk.start));
+            const newStart = Number(slot.dataset.hour) * 60;
+            const newEnd = newStart + dur;
+            blk.start = `${String(Math.floor(newStart/60)).padStart(2,'0')}:00`;
+            blk.end = `${String(Math.floor(newEnd/60)%24).padStart(2,'0')}:${String(newEnd%60).padStart(2,'0')}`;
+            saveState(true); render();
+          };
+        });
+      }
+
+      if (ui.page === 'weekly') {
+        document.getElementById('btnPrevWeek').onclick = () => { ui.weekStart = addDays(ui.weekStart, -7); render(); };
+        document.getElementById('btnNextWeek').onclick = () => { ui.weekStart = addDays(ui.weekStart, 7); render(); };
+        document.getElementById('btnThisWeek').onclick = () => { ui.weekStart = weekStartOf(toKey(new Date())); render(); };
+        const wn = document.getElementById('weeklyNoteInput');
+        if (wn) wn.oninput = () => { state.weeklyNotes[ui.weekStart] = wn.value; saveState(true); };
+        const wf = document.getElementById('weeklyFocusText');
+        if (wf) wf.oninput = () => { if (!state.weeklyFocus[ui.weekStart]) state.weeklyFocus[ui.weekStart] = { text: '', checklist: [] }; state.weeklyFocus[ui.weekStart].text = wf.value; saveState(true); };
+        document.querySelectorAll('[data-wf-toggle]').forEach(b => {
+          b.onclick = () => { const c = state.weeklyFocus[ui.weekStart].checklist[Number(b.dataset.wfToggle)]; c.done = !c.done; saveState(true); render(); };
+        });
+        document.querySelectorAll('[data-add-task-day]').forEach(b => {
+          b.onclick = () => { ui.date = b.dataset.addTaskDay; ui.page = 'daily'; render(); };
+        });
+      }
+
+      if (ui.page === 'monthly') {
+        document.getElementById('btnPrevMonth').onclick = () => { ui.monthCursor--; if (ui.monthCursor < 0) { ui.monthCursor = 11; ui.yearCursor--; } render(); };
+        document.getElementById('btnNextMonth').onclick = () => { ui.monthCursor++; if (ui.monthCursor > 11) { ui.monthCursor = 0; ui.yearCursor++; } render(); };
+      }
+
+      if (ui.page === 'yearly') {
+        document.getElementById('btnPrevYear').onclick = () => { ui.yearCursor--; render(); };
+        document.getElementById('btnNextYear').onclick = () => { ui.yearCursor++; render(); };
+      }
+
+      if (ui.page === 'work') {
+        document.getElementById('btnTimerToggle').onclick = toggleTimerRun;
+        document.getElementById('btnTimerReset').onclick = () => { clearInterval(timer.interval); timer.running = false; timer.remainingSec = (timer.mode==='focus'?timer.focusMin:timer.breakMin)*60; render(); };
+        document.getElementById('btnTimerSkip').onclick = () => { clearInterval(timer.interval); timer.running = false; timer.mode = timer.mode==='focus'?'break':'focus'; timer.remainingSec = (timer.mode==='focus'?timer.focusMin:timer.breakMin)*60; render(); };
+        document.querySelectorAll('[data-preset]').forEach(b => {
+          b.onclick = () => { const [f,br] = b.dataset.preset.split('-').map(Number); timer.focusMin = f; timer.breakMin = br; timer.mode='focus'; timer.running=false; clearInterval(timer.interval); timer.remainingSec = f*60; render(); };
+        });
+        document.querySelectorAll('[data-step-focus]').forEach(b => {
+          b.onclick = () => { timer.focusMin = Math.max(5, timer.focusMin + Number(b.dataset.stepFocus)); if (timer.mode==='focus' && !timer.running) timer.remainingSec = timer.focusMin*60; render(); };
+        });
+        document.querySelectorAll('[data-step-break]').forEach(b => {
+          b.onclick = () => { timer.breakMin = Math.max(1, timer.breakMin + Number(b.dataset.stepBreak)); if (timer.mode==='break' && !timer.running) timer.remainingSec = timer.breakMin*60; render(); };
+        });
+        document.querySelectorAll('[data-pick-domain]').forEach(b => {
+          b.onclick = () => { ui.workDomain = b.dataset.pickDomain; render(); };
+        });
+        document.getElementById('btnAddDomain').onclick = () => {
+          openModal(`<h3 style="margin:0 0 10px 0;">مجال شغل جديد</h3><input class="input" id="newDomInp" placeholder="مثال: تطوير المنتجات" /><button class="btn btn-primary" id="saveDomBtn" style="margin-top:10px;width:100%;">إضافة</button>`);
+          document.getElementById('saveDomBtn').onclick = () => {
+            const v = document.getElementById('newDomInp').value.trim();
+            if (v && !state.workDomains.includes(v)) { state.workDomains.push(v); ui.workDomain = v; saveState(true); }
+            closeModal(); render();
+          };
+        };
+        document.getElementById('workLinkTaskSel').onchange = e => { ui.workLinkedTask = e.target.value; };
+        document.getElementById('btnOpenWheelWork').onclick = openWheelModal;
+        document.getElementById('pastWorkForm').onsubmit = e => {
+          e.preventDefault();
+          state.workSessions.unshift({
+            id: uid(),
+            durationMin: Number(document.getElementById('pwMin').value),
+            date: document.getElementById('pwDate').value,
+            domain: document.getElementById('pwDomain').value,
+            note: document.getElementById('pwNote').value.trim(),
+            isDemo: false,
+          });
+          saveState(true); render(); showToast('تمت إضافة جلسة الشغل إلى السجل');
+        };
+        document.querySelectorAll('[data-del-session]').forEach(b => {
+          b.onclick = () => { state.workSessions = state.workSessions.filter(x => x.id !== b.dataset.delSession); saveState(true); render(); };
+        });
+      }
+
+      if (ui.page === 'habits') {
+        document.getElementById('btnAddHabit').onclick = () => {
+          openModal(`<h3 style="margin:0 0 10px 0;">إضافة عادة</h3><input class="input" id="newHabitInp" placeholder="اسم العادة..." /><button class="btn btn-primary" id="saveHabitBtn" style="margin-top:10px;width:100%;">حفظ</button>`);
+          document.getElementById('saveHabitBtn').onclick = () => {
+            const v = document.getElementById('newHabitInp').value.trim();
+            if (v) { state.habits.push({ id: uid(), title: v, pinned: false, isDemo: false, logs: {} }); saveState(true); }
+            closeModal(); render();
+          };
+        };
+        document.querySelectorAll('[data-del-habit]').forEach(b => {
+          b.onclick = () => { state.habits = state.habits.filter(x => x.id !== b.dataset.delHabit); saveState(true); render(); };
+        });
+      }
+
+      if (ui.page === 'routines') {
+        document.querySelectorAll('[data-rstep]').forEach(b => {
+          b.onclick = () => {
+            const r = state.routines.find(x => x.id === b.dataset.rstep);
+            const s = r.steps.find(x => x.id === b.dataset.sid);
+            const today = toKey(new Date());
+            if (!s.done) s.done = {};
+            s.done[today] = !s.done[today];
+            saveState(true); render();
+          };
+        });
+      }
+
+      if (ui.page === 'projects') {
+        document.getElementById('btnAddProject').onclick = () => {
+          openModal(`<h3 style="margin:0 0 10px 0;">مشروع جديد</h3><input class="input" id="newProjInp" placeholder="اسم المشروع..." /><button class="btn btn-primary" id="saveProjBtn" style="margin-top:10px;width:100%;">إضافة</button>`);
+          document.getElementById('saveProjBtn').onclick = () => {
+            const v = document.getElementById('newProjInp').value.trim();
+            if (v) { state.projects.push({ id: uid(), title: v, status: 'تخطيط', deadline: addDays(toKey(new Date()), 30), isDemo: false }); saveState(true); }
+            closeModal(); render();
+          };
+        };
+      }
+
+      if (ui.page === 'ideas') {
+        document.querySelectorAll('[data-idea-to-today]').forEach(b => {
+          b.onclick = () => {
+            const idea = state.ideas.find(x => x.id === b.dataset.ideaToToday);
+            if (!idea) return;
+            state.tasks.push({ id: uid(), title: idea.text, dueDate: toKey(new Date()), done: false, projectId: null, isDemo: false });
+            idea.sorted = true;
+            saveState(true); render(); showToast('تم تحويل الفكرة إلى مهمة اليوم');
+          };
+        });
+        document.querySelectorAll('[data-idea-del]').forEach(b => {
+          b.onclick = () => { state.ideas = state.ideas.filter(x => x.id !== b.dataset.ideaDel); saveState(true); render(); };
+        });
+      }
+
+      if (ui.page === 'youryear') {
+        document.getElementById('yyWord').oninput = e => { state.yourYear.focusWord = e.target.value; saveState(true); };
+        document.getElementById('yyProud').oninput = e => { state.yourYear.proud = e.target.value; saveState(true); };
+        document.getElementById('yyLesson').oninput = e => { state.yourYear.lesson = e.target.value; saveState(true); };
+      }
+
+      if (ui.page === 'goals') {
+        document.getElementById('btnAddGoal').onclick = () => {
+          openModal(`<h3 style="margin:0 0 10px 0;">هدف جديد</h3><input class="input" id="newGoalInp" placeholder="عنوان الهدف..." /><button class="btn btn-primary" id="saveGoalBtn" style="margin-top:10px;width:100%;">إضافة</button>`);
+          document.getElementById('saveGoalBtn').onclick = () => {
+            const v = document.getElementById('newGoalInp').value.trim();
+            if (v) { state.goals.push({ id: uid(), title: v, category: 'عمل', progress: 0, isDemo: false }); saveState(true); }
+            closeModal(); render();
+          };
+        };
+        document.querySelectorAll('[data-goal-range]').forEach(r => {
+          r.oninput = () => { const g = state.goals.find(x => x.id === r.dataset.goalRange); if (g) { g.progress = Number(r.value); saveState(true); } };
+          r.onchange = () => render();
+        });
+      }
+
+      if (ui.page === 'finance') {
+        document.getElementById('btnAddFinance').onclick = () => {
+          openModal(`
+            <h3 style="margin:0 0 10px 0;">حركة مالية جديدة</h3>
+            <form id="finForm" style="display:flex;flex-direction:column;gap:8px;">
+              <select class="input" id="fType"><option value="expense">مصروف</option><option value="savings">ادخار</option></select>
+              <input type="number" class="input" id="fAmt" required placeholder="المبلغ" />
+              <input type="text" class="input" id="fTitle" required placeholder="البيان" />
+              <button type="submit" class="btn btn-primary">حفظ</button>
+            </form>
+          `);
+          document.getElementById('finForm').onsubmit = e => {
+            e.preventDefault();
+            state.finance.ledger.push({ id: uid(), type: document.getElementById('fType').value, amount: Number(document.getElementById('fAmt').value), title: document.getElementById('fTitle').value.trim(), date: toKey(new Date()), isDemo: false });
+            saveState(true); closeModal(); render();
+          };
+        };
+      }
+
+      if (ui.page === 'travel') {
+        document.querySelectorAll('[data-pack-toggle]').forEach(b => {
+          b.onclick = () => { const p = state.travel.trips[0].packing[Number(b.dataset.packToggle)]; p.done = !p.done; saveState(true); render(); };
+        });
+      }
+
+      if (ui.page === 'house') {
+        document.querySelectorAll('[data-shop-toggle]').forEach(b => {
+          b.onclick = () => { const it = state.house.shopping[Number(b.dataset.shopToggle)]; it.done = !it.done; saveState(true); render(); };
+        });
+        document.querySelectorAll('[data-chore-toggle]').forEach(b => {
+          b.onclick = () => { const it = state.house.chores[Number(b.dataset.choreToggle)]; it.done = !it.done; saveState(true); render(); };
+        });
+      }
+
+      if (ui.page === 'sleep') {
+        document.getElementById('btnSaveSleep').onclick = () => {
+          const today = toKey(new Date());
+          state.sleepLogs[today] = { bed: document.getElementById('slBed').value, wake: document.getElementById('slWake').value, quality: Number(document.getElementById('slQual').value) };
+          saveState(true); showToast('تم حفظ سجل النوم ✓');
+        };
+      }
+
+      if (ui.page === 'health') {
+        const today = toKey(new Date());
+        if (!state.healthLogs[today]) state.healthLogs[today] = { water: 0, walkMin: 0, mood: 'هادئ' };
+        document.querySelectorAll('[data-water-cup]').forEach(b => {
+          b.onclick = () => { state.healthLogs[today].water = Number(b.dataset.waterCup); saveState(true); render(); };
+        });
+        document.getElementById('btnWalkPlus').onclick = () => { state.healthLogs[today].walkMin += 10; saveState(true); render(); };
+        document.getElementById('btnWalkMinus').onclick = () => { state.healthLogs[today].walkMin = Math.max(0, state.healthLogs[today].walkMin - 10); saveState(true); render(); };
+      }
+    }
+
+    /* =====================================================================
+       INIT STATIC CHROME & GLOBAL LISTENERS
+       ===================================================================== */
+    document.getElementById('btnLightMode').innerHTML = svgIcon('sun');
+    document.getElementById('btnDarkMode').innerHTML = svgIcon('moon');
+    document.getElementById('btnPrint').innerHTML = svgIcon('print');
+    document.getElementById('btnSettings').innerHTML = svgIcon('sliders');
+    document.getElementById('captureBulbIcon').innerHTML = svgIcon('bulb');
+
+    document.getElementById('btnLightMode').onclick = () => { state.theme = 'light'; saveState(true); applyTheme(); };
+    document.getElementById('btnDarkMode').onclick = () => { state.theme = 'dark'; saveState(true); applyTheme(); };
+    document.getElementById('btnPrint').onclick = () => window.print();
+    document.getElementById('btnSettings').onclick = openSettingsModal;
+    document.getElementById('btnSaveNow').onclick = () => saveState(false);
+    document.getElementById('btnUnsortedCount').onclick = () => { ui.page = 'ideas'; render(); };
+    document.getElementById('btnQuickAdd').onclick = openBlockModal;
+    document.getElementById('btnMobileQuick').onclick = openBlockModal;
+    document.getElementById('btnHamburger').onclick = openDrawer;
+    document.getElementById('drawerBackdrop').onclick = closeDrawer;
+
+    document.getElementById('quickIdeaInput').addEventListener('keydown', e => {
+      if (e.key === 'Enter') {
+        const val = e.target.value.trim();
+        if (!val) return;
+        state.ideas.unshift({ id: uid(), text: val, date: toKey(new Date()), sorted: false, isDemo: false });
+        e.target.value = '';
+        saveState(true);
+        if (ui.page === 'ideas') render();
+        showToast('تم حفظ الفكرة في الصندوق 💡');
+      }
+    });
+
+    document.getElementById('modalOverlay').onclick = e => { if (e.target.id === 'modalOverlay') closeModal(); };
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+
+    document.getElementById('bannerUploadInput').onchange = e => {
+      const f = e.target.files[0];
+      if (!f) return;
+      const r = new FileReader();
+      r.onload = () => { state.settings.customBannerDataUrl = r.result; saveState(true); closeModal(); render(); };
+      r.readAsDataURL(f);
+    };
+
+    document.getElementById('importJsonInput').onchange = e => {
+      const f = e.target.files[0];
+      if (!f) return;
+      const r = new FileReader();
+      r.onload = () => {
+        try {
+          state = { ...defaultState(), ...JSON.parse(r.result) };
+          saveState(true); closeModal(); render(); showToast('تم استيراد النسخة الاحتياطية');
+        } catch { showToast('ملف JSON غير صالح'); }
+      };
+      r.readAsText(f);
+    };
+
+    // Initial render
+    render();
+  </script>
+</body>
+</html>
